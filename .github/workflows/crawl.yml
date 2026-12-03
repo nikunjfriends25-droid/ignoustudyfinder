@@ -17,7 +17,7 @@ concurrency:
 jobs:
   crawl:
     runs-on: ubuntu-latest
-    timeout-minutes: 185
+    timeout-minutes: 240
     env: { GH_TOKEN: '${{ github.token }}' }
     steps:
       - uses: actions/checkout@v4
@@ -26,10 +26,25 @@ jobs:
       - name: Anything left to do, and is eGyanKosh up?
         id: go
         run: |
-          left=$(zcat data/materials.json.gz | head -c 200 | grep -c '"partial":true' || true)
-          up=$(curl -sk -o /dev/null -m 60 --retry 3 --retry-all-errors -w '%{http_code}' https://egyankosh.ac.in/ || true)
-          echo "unfinished=$left egyankosh=$up" | tee -a "$GITHUB_STEP_SUMMARY"
-          if [ "$left" = 1 ] && [ "$up" != 000 ]; then echo "run=1" >> "$GITHUB_OUTPUT"; fi
+          left=$(zcat data/materials.json.gz 2>/dev/null | head -c 200 | grep -c '"partial":true' || true)
+          echo "unfinished=$left" | tee -a "$GITHUB_STEP_SUMMARY"
+          [ "$left" = 1 ] || exit 0
+          # eGyanKosh's name servers come and go while the site itself is up. Wait for an answer, then remember the address
+          # (HTTPS still checks the certificate, so a wrong address cannot pass for eGyanKosh).
+          gh release download crawl-state -p ip.txt 2>/dev/null || true
+          ip=$(cat ip.txt 2>/dev/null || true)
+          for i in $(seq 1 60); do
+            new=$(getent ahostsv4 egyankosh.ac.in | awk '{print $1; exit}' || true)
+            [ -z "$new" ] || ip=$new
+            if [ -n "$ip" ] && curl -sk -o /dev/null -m 45 --resolve "egyankosh.ac.in:443:$ip" https://egyankosh.ac.in/; then
+              echo "eGyanKosh answers at $ip (try $i)" | tee -a "$GITHUB_STEP_SUMMARY"
+              echo "$ip egyankosh.ac.in" | sudo tee -a /etc/hosts >/dev/null
+              echo "$ip" > ip.txt && gh release upload crawl-state ip.txt --clobber
+              echo "run=1" >> "$GITHUB_OUTPUT"; exit 0
+            fi
+            sleep 30
+          done
+          echo "eGyanKosh did not answer" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Crawl
         if: steps.go.outputs.run
         run: |
