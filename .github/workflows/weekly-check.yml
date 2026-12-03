@@ -11,7 +11,7 @@ on:
       links: { description: 'Also re-check every link (takes hours)', type: boolean, default: false }
   push:
     branches: [main]
-    paths: ['site/**', 'scripts/build_site.mjs', 'data/**']
+    paths: ['site/**', 'scripts/build_site.mjs', 'data/**', '.github/workflows/**']
 
 permissions:
   contents: write
@@ -69,7 +69,8 @@ jobs:
       - name: Open an issue if working links dropped sharply
         if: steps.check.outputs.code == '2'
         env: { GH_TOKEN: '${{ github.token }}' }
-        run: gh issue create --title "Link check: working links dropped sharply ($(date -u +%F))" --body "$(cat data/status_summary.txt)"
+        run: |
+          gh issue create --title "Link check: working links dropped sharply ($(date -u +%F))" --body "$(cat data/status_summary.txt)"
 
   deploy:
     needs: [calendar, verify]
