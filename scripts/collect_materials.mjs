@@ -3,7 +3,7 @@
 //   node collect_materials.mjs                    (everything; resumable, re-run if it stops)
 //   node collect_materials.mjs --verify-only      (re-check links from a finished crawl)
 //   node collect_materials.mjs --snapshot         (publish what an unfinished crawl has found so far)
-//   options: --conc=3  --delay=300  --no-verify
+//   options: --minutes=N (stop after N minutes with everything saved; run again to go on)  --conc=3  --delay=300  --no-verify
 import './_setup.mjs';
 import fs from 'node:fs';
 import zlib from 'node:zlib';
@@ -12,6 +12,7 @@ const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 const args = process.argv.slice(2);
 const opt = (k, d) => { const a = args.find(x => x.startsWith('--' + k + '=')); return a ? a.split('=')[1] : d; };
 const ONLY = opt('school', null), CONC = +opt('conc', 3), DELAY = +opt('delay', 300);
+const MINUTES = +opt('minutes', 0);
 const VERIFY_ONLY = args.includes('--verify-only'), NO_VERIFY = args.includes('--no-verify');
 fs.mkdirSync('data', { recursive: true });
 const STATE = ONLY ? `data/materials_state_${ONLY}.json` : 'data/materials_state.json';
@@ -27,10 +28,11 @@ const inflight = new Map();
 const save = () => { st.live = [...inflight.values()]; fs.writeFileSync(STATE + '.tmp', JSON.stringify(st)); try { fs.renameSync(STATE + '.tmp', STATE); } catch (e) { console.log('save postponed:', e.code); } }; // Windows refuses while another process reads the file
 
 // eGyanKosh's whole address sometimes disappears for hours. That says nothing about a page or file, so wait for it.
-let told = 0;
+let told = 0, gone = 0, failed = 0;
 const siteGone = async e => {
   if (!/EAI_AGAIN|ENOTFOUND/.test(e.cause?.code)) return false;
   if (Date.now() - told > 600000) { told = Date.now(); console.log(new Date().toISOString(), 'eGyanKosh address not found; waiting'); }
+  gone ||= Date.now(); if (MINUTES && Date.now() - gone > 600000) finish('eGyanKosh has been offline for 10 minutes');
   await sleep(60000); return true;
 };
 
@@ -38,7 +40,7 @@ async function get(path, tries = 5) {
   for (let i = 1; i <= tries; i++) {
     try {
       const r = await fetch(BASE + path, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(45000), redirect: 'follow' });
-      if (r.status === 404) return { status: 404, html: '' };
+      gone = 0; if (r.status === 404) return { status: 404, html: '' };
       if (r.status >= 500 || r.status === 429 || r.status === 403) throw new Error('HTTP ' + r.status);
       return { status: r.status, html: await r.text() };
     } catch (e) { if (await siteGone(e)) { i--; continue; } if (i === tries) return { status: 0, html: '', err: String(e) + ' | ' + (e.cause ? (e.cause.code || '') + ' ' + (e.cause.message || e.cause) : '') }; await sleep(1500 * i * i); }
@@ -83,6 +85,7 @@ async function crawl() {
         (async () => {
           await sleep(DELAY);
           const r = await get(job.h);
+          if (r.status) failed = 0; else if (++failed >= 30 && MINUTES) finish('30 pages in a row did not load');
           if (!r.status || r.status >= 400) { st.errors[key] = r.err || r.status; st.errp[key] = job.p; }
           else {
             const p = parse(r.html); const id = job.h.match(/handle\/123456789\/(\d+)/)[1];
@@ -125,7 +128,7 @@ async function check(url) {
 
 async function verify() {
   const all = Object.values(st.items).flatMap(i => i.files.map(f => f.url));
-  const todo = all.filter(u => !st.links[u]);
+  const todo = all.filter(u => !st.links[u] || /error|HTTP (403|429|5)/i.test(st.links[u].why || '')); // a server hiccup is checked again
   console.log(`Verifying ${todo.length} of ${all.length} file links...`);
   let i = 0, n = 0, last = Date.now();
   await Promise.all(Array.from({ length: CONC + 2 }, async () => {
@@ -139,10 +142,18 @@ async function verify() {
 }
 
 const SNAP = args.includes('--snapshot');
+// Writes what is known so far. partial: true until every page is read and every file checked.
+function write(partial) {
+  const items = Object.values(st.items).map(({ path, ...it }) => ({ ...it, paths: (st.paths || {})[it.handle] || [path], files: it.files.map(f => ({ ...f, ...(st.links[f.url] || { ok: null }) })) }));
+  const files = items.flatMap(i => i.files), good = files.filter(f => f.ok).length;
+  const json = JSON.stringify({ generated: new Date().toISOString(), partial, items, listed: st.listed || {}, errors: st.errors });
+  fs.writeFileSync(OUT, OUT.endsWith('.gz') ? zlib.gzipSync(json, { level: 9 }) : json);
+  console.log(`
+${partial ? 'So far' : 'Done'}: ${items.length} items, ${files.length} files, ${good} verified working, ${files.filter(f => f.ok === null).length} not checked yet, ${st.queue.length} pages queued, ${Object.keys(st.errors).length} pages failed.
+Wrote ${OUT}`);
+}
+function finish(why) { console.log('Stopping:', why); save(); write(true); process.exit(0); }
+if (MINUTES) setTimeout(() => finish(`${MINUTES} minutes used`), MINUTES * 60000).unref();
 if (!VERIFY_ONLY && !SNAP) await crawl();
 if (!NO_VERIFY && !SNAP) await verify();
-const items = Object.values(st.items).map(({ path, ...it }) => ({ ...it, paths: (st.paths || {})[it.handle] || [path], files: it.files.map(f => ({ ...f, ...(st.links[f.url] || { ok: null }) })) }));
-const files = items.flatMap(i => i.files), good = files.filter(f => f.ok).length;
-const json = JSON.stringify({ generated: new Date().toISOString(), partial: SNAP, items, listed: st.listed || {}, errors: st.errors });
-fs.writeFileSync(OUT, OUT.endsWith('.gz') ? zlib.gzipSync(json, { level: 9 }) : json);
-console.log(`\nDone. ${items.length} items, ${files.length} files, ${good} verified working, ${files.length - good} bad/unchecked, ${Object.keys(st.errors).length} pages failed.\nWrote ${OUT}`);
+write(SNAP || NO_VERIFY || Object.keys(st.errors).length > 50);

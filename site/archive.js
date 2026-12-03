@@ -14,10 +14,11 @@
     let n = 0;
     links.forEach(a => {
       const arc = a.closest('tr').querySelector('a.arc'); if (!arc) return; n++;
-      [a.href, arc.href] = [arc.href, a.href]; arc.textContent = 'Try IGNOU'; arc.removeAttribute('title');
+      [a.href, arc.href] = [arc.href, a.href]; arc.textContent = 'Original link'; arc.title = "Opens the file on IGNOU's own server, when it is back";
+      [...a.childNodes].find(c => c.nodeType === 3).data = 'Saved copy';
     });
     const p = document.createElement('p'); p.className = 'note down'; p.setAttribute('role', 'status');
-    p.textContent = `${NAMES[host]} is not answering right now. ` + (n ? `Downloads marked "Try IGNOU" now open a saved copy from the Wayback Machine instead.` : 'There is no saved copy of these files yet. Please try again later.');
+    p.textContent = `${NAMES[host]} is not answering right now. ` + (n ? `"Saved copy" buttons open the copy kept by the Wayback Machine. Files with a plain Download button have no saved copy, so try those later.` : 'There is no saved copy of these files yet. Please try again later.');
     links[0].closest('table').before(p);
   });
 })();

@@ -1,0 +1,51 @@
+# Reads eGyanKosh a piece at a time until every page is read and every file checked, then stops doing anything.
+# Progress is kept in the "crawl-state" release, so each run continues where the last one stopped.
+name: eGyanKosh crawl
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: crawl
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 185
+    env: { GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Anything left to do, and is eGyanKosh up?
+        id: go
+        run: |
+          left=$(zcat data/materials.json.gz | head -c 200 | grep -c '"partial":true' || true)
+          up=$(curl -sk -o /dev/null -m 60 --retry 3 --retry-all-errors -w '%{http_code}' https://egyankosh.ac.in/ || true)
+          echo "unfinished=$left egyankosh=$up" | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ "$left" = 1 ] && [ "$up" != 000 ]; then echo "run=1" >> "$GITHUB_OUTPUT"; fi
+      - name: Crawl
+        if: steps.go.outputs.run
+        run: |
+          gh release download crawl-state -p materials_state.json.gz -D data
+          gunzip data/materials_state.json.gz
+          node scripts/collect_materials.mjs --conc=3 --delay=300 --minutes=160 | tee crawl.log
+          tail -3 crawl.log >> "$GITHUB_STEP_SUMMARY"
+          gzip -k data/materials_state.json
+          gh release upload crawl-state data/materials_state.json.gz --clobber
+      - name: Publish what was found
+        if: steps.go.outputs.run
+        run: |
+          git config user.name "crawler"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/materials.json.gz
+          git diff --cached --quiet && exit 0
+          git commit -m "Study material: $(tail -2 crawl.log | head -1 | cut -c1-150)"
+          git pull --rebase && git push
+          gh workflow run weekly-check.yml   # rebuild and deploy the site
