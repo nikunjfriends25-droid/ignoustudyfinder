@@ -35,6 +35,7 @@ jobs:
       - run: sudo apt-get install -y poppler-utils >/dev/null && pip install --quiet pdfplumber
       - run: node scripts/collect_calendar.mjs
       - run: node scripts/collect_admission.mjs   # programmes open for admission + where to study (IGNOU admission portal)
+        continue-on-error: true   # the portal refuses GitHub's servers at times; the previous data is kept
       - name: Commit calendar
         run: |
           git config user.name "calendar-bot"
@@ -59,11 +60,13 @@ jobs:
           code=$?
           echo "code=$code" >> "$GITHUB_OUTPUT"
           [ "$code" = 0 ] || [ "$code" = 2 ]
+      - run: node scripts/collect_archive.mjs   # which files have a Wayback Machine copy
+        continue-on-error: true
       - name: Commit status
         run: |
           git config user.name "link-checker"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/status*
+          git add data/status* data/archive.json.gz
           git diff --cached --quiet || git commit -m "Weekly link check: $(cat data/status_summary.txt | cut -c1-200)"
           git pull --rebase && git push
       - name: Open an issue if working links dropped sharply

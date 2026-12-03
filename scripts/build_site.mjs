@@ -24,7 +24,7 @@ const extTab = h => h.replace(/<a\b(?![^>]*\btarget=)([^>]*\bhref="(?:https?:)?\
 const write = (f, s) => { f = f.replace(/^site\//, OUT + '/'); if (typeof s === 'string' && f.endsWith('.html')) s = extTab(s); fs.mkdirSync(f.replace(/[\\/][^\\/]+$/, ''), { recursive: true }); fs.writeFileSync(f, s); };
 
 fs.rmSync(OUT, { recursive: true, force: true });
-for (const f of ['norm.js', 'search.js', 'centres.js', 'calendar.js', 'tour.js', 'favicon.svg', 'og.png']) write('site/' + f, fs.readFileSync('site/' + f));
+for (const f of ['norm.js', 'search.js', 'centres.js', 'calendar.js', 'tour.js', 'archive.js', 'favicon.svg', 'og.png']) write('site/' + f, fs.readFileSync('site/' + f));
 fs.cpSync('site/fonts', OUT + '/fonts', { recursive: true }); fs.cpSync('site/vendor', OUT + '/vendor', { recursive: true });
 
 const changelog = rd('site/changelog.json'); // newest first; add a row with every meaningful update
@@ -41,6 +41,9 @@ if (!matDone) { // the schools already crawled and checked on their own
   const done = fs.readdirSync('data').filter(f => /^materials_\d+\.json$/.test(f)).flatMap(f => rd('data/' + f).items), ids = new Set(done.map(i => i.handle));
   matItems.splice(0, Infinity, ...done, ...matItems.filter(i => !ids.has(i.handle)));
 }
+// Wayback Machine copies (collect_archive.mjs): url -> [timestamp, original url]
+const copies = fs.existsSync('data/archive.json.gz') ? JSON.parse(zlib.gunzipSync(fs.readFileSync('data/archive.json.gz'))).copies : {};
+const arcUrl = u => copies[u] ? `https://web.archive.org/web/${copies[u][0]}id_/${copies[u][1].replace(/ /g, '%20')}` : '';
 // Weekly verify_links.mjs results override the crawl-time checks.
 const status = fs.existsSync('data/status.json') ? rd('data/status.json') : { links: {} };
 const live = (url, ok, at, bytes, why) => { const s = status.links[url]; return s ? { ok: !!s[0], at: s[3] || status.checked, bytes: s[1] ?? bytes, why: s[2] } : { ok: ok === null || ok === undefined ? (ok === null ? null : false) : !!ok, at, bytes, why }; };
@@ -170,7 +173,7 @@ ${ld({ '@context': 'https://schema.org', '@graph': [{ '@type': 'WebPage', '@id':
 </head><body>${ICONS}<a class="skip" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap"><a class="brand" href="${root}index.html">${SITE_NAME}<span>Unofficial student aid</span></a>
 <nav class="nav" aria-label="Main">${NAV.map(([h, t]) => `<a href="${root}${h}"${path === h ? ' aria-current="page"' : ''}>${t}</a>`).join('')}${tour ? '<button type="button" class="tour-btn" id="tour-btn" hidden>Tour</button>' : ''}</nav></div></header>
-<main id="main">${cover}${body}</main>${tour ? `<script>window.TOUR=${JSON.stringify(tour).replace(/</g, '\\u003c')}</script><script src="${root}tour.js" defer></script>` : ''}
+<main id="main">${cover}${body}</main>${tour ? `<script>window.TOUR=${JSON.stringify(tour).replace(/</g, '\\u003c')}</script><script src="${root}tour.js" defer></script>` : ''}${/class="rep arc"/.test(body) ? `<script src="${root}archive.js" defer></script>` : ''}
 <footer class="foot"><div class="wrap"><p><b>Not affiliated with IGNOU.</b> All study material and question papers belong to IGNOU, and every download goes to IGNOU's own servers. Links are checked every week. <a href="${root}about.html">How links are checked</a> · <a href="https://github.com/${REPO}/issues/new?title=Correction%20or%20removal%20request">Corrections and removal requests</a></p>
 <p>Built by <a href="${LINKEDIN}" rel="author">${AUTHOR}</a>. No ads, no sign-up, no tracking. <a href="${root}about.html#versions">Version ${changelog[0][0].slice(1)}</a></p></div></footer></body></html>`;
 }
@@ -178,7 +181,8 @@ const cells = (code, cls = '') => { const ch = [...String(code)]; return `<h1 cl
 const dshort = iso => { if (!iso) return ''; const d = new Date(iso); return `${d.getUTCDate()} ${'JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC'.split(' ')[d.getUTCMonth()]} ${String(d.getUTCFullYear()).slice(2)}`; };
 const stamp = (f, none) => none ? `<span class="stamp gap">No file on eGyanKosh</span>` : f.ok === null ? `<span class="stamp gap" title="Found on eGyanKosh; the link check has not reached it yet">Not checked yet</span>` : f.ok ? `<span class="stamp ok" title="Checked ${day(f.at)}">Working <i>${dshort(f.at)}</i></span>` : `<span class="stamp bad" title="${esc(f.why || '')}; checked ${day(f.at)}">Not working <i>${dshort(f.at)}</i></span>`;
 const report = (what, url) => `<a class="rep" href="https://github.com/${REPO}/issues/new?title=${encodeURIComponent('Broken link: ' + what)}&body=${encodeURIComponent('Link: ' + url + '\nWhat happened: ')}">Report</a>`;
-const dl = (f, label) => f.ok || f.ok === null ? `<a class="dl" href="${esc(f.url)}" rel="nofollow"><svg aria-hidden="true"><use href="#i-dl"/></svg>${esc(label)}${f.bytes ? ` <small>${mb(f.bytes)}</small>` : ''}</a>` : `<span class="mute">IGNOU's file is ${esc(/empty/.test(f.why || '') ? 'empty' : /missing|404/.test(f.why || '') ? 'missing' : 'broken')}</span>`;
+const arc = f => (f.ok || f.ok === null) && arcUrl(f.url) ? `<a class="rep arc" href="${esc(arcUrl(f.url))}" rel="nofollow" title="Saved by the Wayback Machine in ${copies[f.url][0].slice(0, 4)}. Use it when IGNOU's link does not open.">Archived copy</a>` : '';
+const dl = (f, label) => f.ok === false && arcUrl(f.url) ? `<a class="dl" href="${esc(arcUrl(f.url))}" rel="nofollow"><svg aria-hidden="true"><use href="#i-dl"/></svg>Archived copy</a>` : f.ok || f.ok === null ? `<a class="dl" href="${esc(f.url)}" rel="nofollow"><svg aria-hidden="true"><use href="#i-dl"/></svg>${esc(label)}${f.bytes ? ` <small>${mb(f.bytes)}</small>` : ''}</a>` : `<span class="mute">IGNOU's file is ${esc(/empty/.test(f.why || '') ? 'empty' : /missing|404/.test(f.why || '') ? 'missing' : 'broken')}</span>`;
 const sessLabel = s => s.replace('June', 'Jun');
 // Project, dissertation, practical and internship courses have no term-end paper by design.
 const NO_PAPER = /\b(project|dissertation|internship|field ?work|practicum|practical|lab(oratory)?|viva|workshop|training)\b/i;
@@ -203,11 +207,11 @@ for (const c of courses.values()) {
   const sessions = [...new Set(c.papers.map(p => p.session))];
   const nOk = c.papers.filter(p => p.ok).length;
   const hasVar = c.papers.some(p => p.variant || p.combined);
-  const paperRows = c.papers.map(p => `<tr class="${p.ok ? 'ok' : 'bad'}"><td class="sess">${esc(sessLabel(p.session))}</td>${hasVar ? `<td class="what">${p.variant ? esc(p.variant) : ''}${p.combined ? `<small>Combined paper: ${esc(p.combined)}</small>` : ''}</td>` : ''}<td class="act">${dl(p, 'Download PDF')}</td><td class="st">${stamp(p)}${p.ok ? '' : report(c.code + ' ' + p.session, p.url)}</td></tr>`).join('');
+  const paperRows = c.papers.map(p => `<tr class="${p.ok ? 'ok' : 'bad'}"><td class="sess">${esc(sessLabel(p.session))}</td>${hasVar ? `<td class="what">${p.variant ? esc(p.variant) : ''}${p.combined ? `<small>Combined paper: ${esc(p.combined)}</small>` : ''}</td>` : ''}<td class="act">${dl(p, 'Download PDF')}</td><td class="st">${stamp(p)}${arc(p)}${p.ok ? '' : report(c.code + ' ' + p.session, p.url)}</td></tr>`).join('');
   const groups = new Map();
   for (const m of c.mats) { const k = [m.edition, ...m.sub].filter(Boolean).join(' · ') || 'Course material'; (groups.get(k) || groups.set(k, []).get(k)).push(m); }
   const grp = ([k, ms]) => `<h3 class="sub">${esc(k.replace(/^(Current|Archived) · /, ''))}</h3><table class="rows"><thead><tr><th>Unit</th><th>File</th><th>Status</th></tr></thead><tbody>${ms.sort((a, b) => a.title.localeCompare(b.title, 'en', { numeric: true })).map(m => m.files.length
-    ? m.files.map(f => `<tr class="${f.ok ? 'ok' : 'bad'}"><td class="what">${esc(m.title)}${m.files.length > 1 ? `<small>${esc(f.name)}</small>` : ''}</td><td class="act">${dl(f, 'Download')}</td><td class="st">${stamp(f)}${f.ok ? '' : report(c.code + ' ' + m.title, f.url)}</td></tr>`).join('')
+    ? m.files.map(f => `<tr class="${f.ok ? 'ok' : 'bad'}"><td class="what">${esc(m.title)}${m.files.length > 1 ? `<small>${esc(f.name)}</small>` : ''}</td><td class="act">${dl(f, 'Download')}</td><td class="st">${stamp(f)}${arc(f)}${f.ok ? '' : report(c.code + ' ' + m.title, f.url)}</td></tr>`).join('')
     : `<tr class="bad"><td class="what">${esc(m.title)} <a href="https://egyankosh.ac.in/handle/123456789/${m.handle}">eGyanKosh page</a></td><td class="act"></td><td class="st">${stamp(null, true)}</td></tr>`).join('')}</tbody></table>`;
   const sorted = [...groups].sort(([a], [b]) => a.localeCompare(b, 'en', { numeric: true }));
   const cur = sorted.filter(([k]) => !k.startsWith('Archived')), arch = sorted.filter(([k]) => k.startsWith('Archived'));
@@ -339,7 +343,7 @@ for (const p of progs) {
 <ul class="facts"><li class="on"><a href="../s/${p.school.id}.html">${esc(p.school.name)}</a></li>${duration(d) ? `<li>${esc(duration(d))}</li>` : ''}<li>${new Set(p.courses.map(x => x.c)).size} courses</li>${open ? '<li class="on">Open for admission</li>' : `<li>Not open for admission now${successor ? '' : ''}</li>`}</ul>${!open ? `<p class="contents">${successor ? `IGNOU's admission portal does not list ${esc(p.code)}. The programme open for admission now is <a href="${slug(successor.code)}.html">${esc(successor.code)}</a>.` : `IGNOU's admission portal does not list ${esc(p.code)}, so it is probably an older version or not taking new students. Existing students' papers and material are below.`}</p>` : ''}</div></section>`;
   const body = `<div class="back wrap">${admissionSlip(d)}${where}<h2 class="plate">Courses <b>tap a code for its papers and material</b></h2>
 ${tbl || '<p class="note">IGNOU\'s programme page lists no courses for this programme.</p>'}
-${progMats.has(p) ? `<h2 class="plate">Programme guide and full downloads</h2><table class="rows"><tbody>${progMats.get(p).flatMap(m => m.files.length ? m.files.map(f => `<tr class="${f.ok ? 'ok' : 'bad'}"><td class="what">${esc(m.path.slice(-2).join(' · '))}<small>${esc(f.name)}</small></td><td class="act">${dl(f, 'Download')}</td><td class="st">${stamp(f)}</td></tr>`) : [`<tr class="bad"><td class="what">${esc(m.title)}</td><td class="act"></td><td class="st">${stamp(null, true)}</td></tr>`]).join('')}</tbody></table>` : ''}
+${progMats.has(p) ? `<h2 class="plate">Programme guide and full downloads</h2><table class="rows"><tbody>${progMats.get(p).flatMap(m => m.files.length ? m.files.map(f => `<tr class="${f.ok ? 'ok' : 'bad'}"><td class="what">${esc(m.path.slice(-2).join(' · '))}<small>${esc(f.name)}</small></td><td class="act">${dl(f, 'Download')}</td><td class="st">${stamp(f)}${arc(f)}</td></tr>`) : [`<tr class="bad"><td class="what">${esc(m.title)}</td><td class="act"></td><td class="st">${stamp(null, true)}</td></tr>`]).join('')}</tbody></table>` : ''}
 ${d.Introduction ? `<h2 class="plate">About the programme</h2><div class="prose"><p class="pre">${esc(d.Introduction)}</p></div>` : ''}
 <p class="src">Source: <a href="${esc(p.url)}">IGNOU programme page</a></p></div>`;
   write('site/' + pPath(p.code), page({ path: pPath(p.code), tour: TOURS.programme, title: `${p.name}: courses, question papers & study material | IGNOU`, desc: `All ${new Set(p.courses.map(x => x.c)).size} courses of IGNOU ${p.name} with checked links to previous-year question papers and eGyanKosh study material.`, body, cover, root: '../' }));

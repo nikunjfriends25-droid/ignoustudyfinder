@@ -40,6 +40,7 @@ await Promise.all([0, 1].map(async () => {
     if (out.length % 25 === 0) console.log(`  ${out.length}/${ids.length}`);
   }
 }));
+if (out.filter(p => p.error).length > ids.length * 0.1 || ids.length < 100) throw new Error('too many programme pages failed; keeping the previous data');
 out.sort((a, b) => (a.code || '').localeCompare(b.code || ''));
 fs.writeFileSync('data/admission.json', JSON.stringify({ source: BASE + '/index.php/site/programmes', retrieved_at: new Date().toISOString().slice(0, 10), programmes: out }, null, 1));
 const withC = out.filter(p => p.centres?.length);
