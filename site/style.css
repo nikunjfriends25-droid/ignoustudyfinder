@@ -80,7 +80,8 @@ table.rows{width:100%;border-collapse:collapse;font-size:.95rem;margin-top:.1rem
 .rows tr.go:hover{background:var(--sheet)}.rows tr.go:hover td.code a,.rows tr.go:hover td.what a{text-decoration:underline}
 /* every table on a page uses the same column grid */
 @media (min-width:40.01rem){table.rows.prog{table-layout:fixed}.rows.prog th:nth-child(1),.rows.prog td:nth-child(1){width:9.5rem}.rows.prog th:nth-child(n+3),.rows.prog td:nth-child(n+3){width:8.5rem}
- table.rows:not(.prog){table-layout:fixed}.rows:not(.prog) td.sess,.rows:not(.prog) th:first-child{width:8rem}.rows:not(.prog) td.act,.rows:not(.prog) th:nth-last-child(2){width:13rem}.rows:not(.prog) td.st,.rows:not(.prog) th:last-child{width:12rem}}
+ table.rows:not(.prog){table-layout:fixed}.rows:not(.prog) td.sess,.rows:not(.prog) th.s{width:8rem}.rows:not(.prog) td.act,.rows:not(.prog) th:nth-last-child(2){width:14.5rem}.rows:not(.prog) td.st,.rows:not(.prog) th:last-child{width:12rem}}
+@media (min-width:56rem){.rows:not(.prog):not(.stat):not(.cal) td.st,.rows:not(.prog):not(.stat):not(.cal) th:last-child{width:19.5rem}}
 .rows tr.bad .sess,.rows tr.bad .what{color:var(--mute)}
 .rows .what small{display:block}
 
@@ -90,7 +91,7 @@ table.rows{width:100%;border-collapse:collapse;font-size:.95rem;margin-top:.1rem
 .dl small{color:inherit;opacity:.8;font-weight:600}
 .dl:hover{background:var(--paper);color:var(--ink)}
 .dl:active{transform:translateY(1px)}
-.rep{font-size:.85rem;font-weight:600;margin-left:.4rem;white-space:nowrap}
+.rep{font-size:.85rem;font-weight:600;margin-right:.5rem;white-space:nowrap}td.st .stamp{margin-right:.5rem}
 
 /* stamps */
 .stamp{display:inline-block;font:400 .82rem/1 var(--display);letter-spacing:.06em;text-transform:uppercase;padding:.3rem .45rem .26rem;border:2px solid currentColor;transform:rotate(-2deg);white-space:nowrap}
@@ -182,7 +183,7 @@ details.arch summary{cursor:pointer;font:400 1.05rem/1 var(--display);text-trans
   table.rows,table.rows tbody,table.rows tr,table.rows td{display:block}
   table.rows tr{display:grid;grid-template-columns:1fr auto;grid-template-areas:"s st" "w w" "a a";align-items:center;gap:.45rem .6rem;padding:.75rem 0;border-bottom:1px solid var(--rule)}
   table.rows td{border:0;padding:0}
-  table.rows td.sess{grid-area:s}table.rows td.st{grid-area:st;text-align:right}table.rows td.what{grid-area:w}table.rows td.act{grid-area:a}
+  table.rows td.sess{grid-area:s}table.rows td.st{grid-area:st;text-align:right}td.st>:last-child{margin-right:0!important}table.rows td.what{grid-area:w}table.rows td.act{grid-area:a}
   table.rows td.what:empty,table.rows td.act:empty{display:none}
   table.rows tr:not(:has(td.sess)){grid-template-areas:"w st" "a a"}
   table.rows td.act .dl{width:100%;justify-content:center}
@@ -281,7 +282,7 @@ details.raw{margin-top:.6rem}details.raw summary{cursor:pointer;font-weight:700;
 .bc-day.mine{background:var(--exam-bg)}.bc-day.mine.ev{background:var(--hi)}
 .calf{margin-top:1rem}
 /* eligibility: requirement, subject chips, conditions */
-.slip .elig.wide{grid-column:1/-1;border-right:0}
+.slip .slot.wide{grid-column:1/-1;border-right:0}.slip .med.wide{border-bottom:2px solid var(--rule)}
 .slip .elig .req{margin:.35rem 0 0;font-size:1.05rem}
 .slip .subj{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.5rem}
 .slip .subj span{border:1.5px solid var(--rule);padding:.2rem .5rem;font-size:.88rem;font-weight:600;background:var(--paper)}

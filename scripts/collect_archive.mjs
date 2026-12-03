@@ -1,5 +1,5 @@
 // Which IGNOU / eGyanKosh files have a copy on the Internet Archive's Wayback Machine (asked once per folder through its
-// public CDX index, not per file). The site offers that copy as "Archived copy" when IGNOU's own server is down.
+// public CDX index, not per file). The site offers that copy as "Wayback copy" when IGNOU's own server is down.
 //   node scripts/collect_archive.mjs [--sample=40]   -> data/archive.json.gz { checked, copies: { url: [timestamp, originalUrl] } }
 // --sample=N also opens N random copies and reports how many are real files.
 import './_setup.mjs';
