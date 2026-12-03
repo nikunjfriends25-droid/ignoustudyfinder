@@ -1,0 +1,11 @@
+mirror/
+node_modules/
+data/*_state*.json
+data/*.tmp
+dist/
+.venv/
+HANDOFF_PROMPT.md
+backups/
+.impeccable/questions/
+.impeccable/review/
+.impeccable/direction-payload.json

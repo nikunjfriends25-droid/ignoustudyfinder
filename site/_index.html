@@ -1,0 +1,18 @@
+IGNOU question papers & study material: search any course | IGNOU Study Finder
+Find IGNOU previous-year question papers and eGyanKosh study material for any course or programme. Every link is checked weekly, so you can see which files actually work.
+<div class="sheet wrap">
+<h1 class="ask lbl"><label for="q">Search any course or programme</label></h1>
+<form role="search" action="index.html" onsubmit="return false">
+<input id="q" name="q" class="field" type="search" autocomplete="off" autocapitalize="characters" spellcheck="false" enterkeyhint="search" placeholder="MWG-101" aria-describedby="hint">
+</form>
+<div class="preview" id="preview" aria-hidden="true"></div>
+<p class="hint" id="hint">A code in any style (<b>mwg 1</b>, <b>BCS-011</b>), a programme (<b>MAWGS</b>, <b>BCA</b>), or any words: <b>gender</b>, <b>masters computer</b>, <b>phd</b>.</p>
+<noscript><p class="note">Search needs JavaScript. You can still browse every school and programme below.</p></noscript>
+<div id="results" aria-live="polite"></div>
+<div class="ledger"><span class="big">{{papersOk}} of {{papers}} papers working<br>checked {{lastCheckShort}}</span>
+<p>We open every IGNOU link and keep it only if a real PDF comes back. <span class="stamp ok">Working</span> means it opened on the date shown. <span class="stamp bad">Not working</span> means IGNOU sent an empty file or an error. Broken ones stay listed, so you know the gap is IGNOU's.</p></div>
+<section class="shelf" aria-labelledby="browse"><h2 class="rhead" id="browse">Or browse by school</h2>
+{{shelf}}</section>
+<p class="src">{{programmes}} programmes · {{catalogCourses}} courses · {{matOk}} study-material files · <a href="centres.html">{{centres}} regional centres</a> · <a href="coverage.html">what is missing</a></p>
+</div>
+<script type="module" src="search.js"></script>

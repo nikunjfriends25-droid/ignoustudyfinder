@@ -1,0 +1,76 @@
+Verified 67731 working paper links out of 68905 found.
+
+June 2026   2936 working /  3204 listed  (268 broken)
+Dec 2025    2754 working /  2805 listed  (51 broken)
+June 2025   2610 working /  2612 listed  (2 broken)
+Dec 2024    2453 working /  2455 listed  (2 broken)
+June 2024   2028 working /  2030 listed  (2 broken)
+Dec 2023    1998 working /  2006 listed  (8 broken)
+June 2023   2337 working /  2355 listed  (18 broken)
+Dec 2022    1868 working /  1890 listed  (22 broken)
+June 2022   1754 working /  1757 listed  (3 broken)
+Dec 2021    1369 working /  1442 listed  (73 broken)
+June 2021   1066 working /  1092 listed  (26 broken)
+Dec 2020    1223 working /  1275 listed  (52 broken)
+June 2020   1322 working /  1322 listed  (0 broken)
+Dec 2019     792 working /  1101 listed  (309 broken)
+June 2019   1914 working /  1915 listed  (1 broken)
+Dec 2018    1885 working /  1887 listed  (2 broken)
+June 2018   2157 working /  2158 listed  (1 broken)
+Dec 2017    2523 working /  2528 listed  (5 broken)
+June 2017    547 working /   547 listed  (0 broken)
+Dec 2016    2518 working /  2520 listed  (2 broken)
+June 2016   2409 working /  2413 listed  (4 broken)
+Dec 2015    2550 working /  2550 listed  (0 broken)
+June 2015   2535 working /  2566 listed  (31 broken)
+Dec 2014    2614 working /  2667 listed  (53 broken)
+June 2014   2468 working /  2470 listed  (2 broken)
+Dec 2013    2633 working /  2634 listed  (1 broken)
+June 2013   2757 working /  2757 listed  (0 broken)
+Dec 2012    2439 working /  2525 listed  (86 broken)
+June 2012   2271 working /  2272 listed  (1 broken)
+Dec 2011    2289 working /  2291 listed  (2 broken)
+June 2011   1804 working /  1833 listed  (29 broken)
+Dec 2010    1472 working /  1516 listed  (44 broken)
+June 2010   1436 working /  1510 listed  (74 broken)
+
+Session/school pages that would not load (39):
+  unlabelled  no session in URL (not crawled)  https://webservices.ignou.ac.in/pre-question/2008/QP_2008.htm
+  unlabelled  no session in URL (not crawled)  https://webservices.ignou.ac.in/pre-question/2009/QP_2009.htm
+  June 2021  404  https://webservices.ignou.ac.in/pre-question/Question%20Paper%20June%202021/SOSW/sosw1.htm
+  Dec 2020  404  https://webservices.ignou.ac.in/pre-question/Question%20Paper%20December%202020/SOSW/sosw1.htm
+  Dec 2019  404  https://webservices.ignou.ac.in/pre-question/Question%20Paper%20December%202019/SOMS/soms.htm
+  Dec 2019  404  https://webservices.ignou.ac.in/pre-question/Question%20Paper%20December%202019/soms/soms.htm
+  Dec 2019  404  https://webservices.ignou.ac.in/pre-question/Question%20Paper%20December%202019/SOGDS/sogds.htm
+  June 2017  404  https://webservices.ignou.ac.in/pre-question/Question%20Paper%20June%202017/SOMS/soms.htm
+  June 2017  404  https://webservices.ignou.ac.in/pre-question/Question%20Paper%20June%202017/soms/soms.htm
+  June 2017  404  https://webservices.ignou.ac.in/pre-question/Question%20Paper%20June%202017/STRIDE/stride.htm
+  June 2017  404  https://webservices.ignou.ac.in/pre-question/Question%20Paper%20June%202017/sohs/sohs.htm
+  June 2017  404  https://webservices.ignou.ac.in/pre-question/Question%20Paper%20June%202017/SOET/soet.htm
+  June 2017  404  https://webservices.ignou.ac.in/pre-question/Question%20Paper%20June%202017/SOH/soh.htm
+  June 2017  404  https://webservices.ignou.ac.in/pre-question/Question%20Paper%20June%202017/SOS/sos.htm
+  June 2017  404  https://webservices.ignou.ac.in/SOS/sos.htm
+  June 2017  404  https://webservices.ignou.ac.in/pre-question/Question%20Paper%20June%202017/SOJNMS/sojnms.htm
+  June 2017  404  https://webservices.ignou.ac.in/pre-question/Question%20Paper%20June%202017/SOTHSM/sothsm.htm
+  June 2017  404  https://webservices.ignou.ac.in/pre-question/Question%20Paper%20June%202017/SOL/sol.htm
+  June 2017  404  https://webservices.ignou.ac.in/pre-question/Question%20Paper%20June%202017/SOTST/sotst.htm
+  June 2017  404  https://webservices.ignou.ac.in/pre-question/Question%20Paper%20June%202017/SOGDS/sogds.htm
+  June 2017  404  https://webservices.ignou.ac.in/pre-question/Question%20Paper%20June%202017/SOVET/sovet.htm
+  June 2017  404  https://webservices.ignou.ac.in/pre-question/Question%20Paper%20June%202017/SOPVA/sopva.htm
+  June 2017  404  https://webservices.ignou.ac.in/pre-question/Question%20Paper%20June%202017/SOITS/soits.htm
+  June 2017  404  https://webservices.ignou.ac.in/pre-question/Question%20Paper%20June%202017/SOFL/sofl.htm
+  June 2017  404  https://webservices.ignou.ac.in/pre-question/Question%20Paper%20June%202017/SOSW/sosw.htm
+  Dec 2016  404  https://webservices.ignou.ac.in/SOS/sos.htm
+  June 2016  404  https://webservices.ignou.ac.in/SOS/sos.htm
+  Dec 2015  404  https://webservices.ignou.ac.in/SOS/sos.htm
+  June 2012  404  https://webservices.ignou.ac.in/pre-question/Question%20Paper%20June%202012/QP_June%20_2012.htm
+  Dec 2011  404  https://webservices.ignou.ac.in/pre-question/Question%20Papers%20December%202011/QP_December%20_2011.htm
+  June 2011  404  https://webservices.ignou.ac.in/pre-question/Question%20papers%20June%202011/Health%20Sc/sohs.htm
+  June 2011  0  http://webserver.ignou.ac.in/prevyrpapers/Question%20papers%20June%202009/Health%20Sc/sohs.htm
+  June 2011  0  http://webserver.ignou.ac.in/prevyrpapers/Question%20papers%20June%202009/SOET/soet.htm
+  June 2011  0  http://webserver.ignou.ac.in/prevyrpapers/Question%20papers%20Apr%20&%20Aug2011/SOTHSSM/sot.htm
+  June 2011  0  http://webserver.ignou.ac.in/prevyrpapers/Question%20papers%20Apr%20&%20Aug2011/NCDS/ncds.htm
+  June 2011  0  http://webserver.ignou.ac.in/prevyrpapers/QP_june_2011.htm
+  June 2010  404  https://webservices.ignou.ac.in/pre-question/Question%20papers%20June%202010/SOEDS/soeds.htm
+  June 2010  0  http://www.ignou.ac.in/prevyrpapers/Question%20papers%20June%202009/Health%20Sc/sohs.htm
+  June 2010  0  http://www.ignou.ac.in/prevyrpapers/Question%20papers%20June%202009/SOET/soet.htm

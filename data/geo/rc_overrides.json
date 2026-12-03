@@ -1,0 +1,104 @@
+{
+ "_note": "Hand-checked 2026-11-30 against each RC's own Contact Us page, used where the automatic parse missed the address or OSM's PIN centroid was wrong. 'query' is geocoded with Nominatim free text.",
+ "Delhi-3": {
+  "address": [
+   "Delhi Library Association Building, Ranganathan Bhawan, C-Block",
+   "Near Community Centre, Naraina Vihar",
+   "New Delhi-110028"
+  ],
+  "pin": "110028",
+  "phones": [
+   "011-25774255, 25774256"
+  ],
+  "email": [
+   "rcdelhi3@ignou.ac.in"
+  ],
+  "query": "Naraina Vihar, New Delhi"
+ },
+ "Koraput": {
+  "address": [
+   "IGNOU Regional Centre",
+   "District Agriculture Office Road",
+   "Koraput - 764020, Odisha"
+  ],
+  "pin": "764020",
+  "phones": [
+   "06852-252982, 9439331223"
+  ],
+  "email": [
+   "rckoraput@ignou.ac.in"
+  ],
+  "query": "Koraput, Odisha"
+ },
+ "Jammu": {
+  "address": [
+   "IGNOU Regional Centre",
+   "Rajinder Vihar, Phase-I, Bantalab, Jammu",
+   "J&K-181123"
+  ],
+  "pin": "181123",
+  "phones": [
+   "0191-2503153"
+  ],
+  "email": [
+   "rcjammu@ignou.ac.in"
+  ],
+  "query": "Bantalab, Jammu"
+ },
+ "Jorhat": {
+  "query": "Jorhat, Assam",
+  "note": "Baligaon locality not in OSM; placed at Jorhat town."
+ },
+ "Lucknow": {
+  "query": "Telibagh, Lucknow"
+ },
+ "Itanagar": {
+  "query": "Vivek Vihar, Itanagar"
+ },
+ "Chennai": {
+  "query": "Vepery, Chennai",
+  "note": "OSM's centroid for PIN 600007 is 41 km off (Sriperumbudur); geocoded by locality instead."
+ },
+ "Bhagalpur": {
+  "address": [
+   "IGNOU Regional Centre Bhagalpur, Room No. 305",
+   "Institutional Area, Mithapur, Patna - 800001"
+  ],
+  "pin": "800001",
+  "email": [
+   "rcbhagalpur@ignou.ac.in"
+  ],
+  "phones": [
+   "Help desk: Economics Department, T.N.B. College, Bhagalpur-812007, 0641-2610055"
+  ],
+  "note": "IGNOU lists this RC's office in Patna; the Bhagalpur help desk is at T.N.B. College."
+ },
+ "Angul": {
+  "query": "Angul, Odisha",
+  "note": "OSM PIN 759122 centroid is 33 km from Angul town; placed at the town (RC is at Similipada Chowk, Angul)."
+ },
+ "Dehradun": {
+  "address": [
+   "Indira Gandhi National Open University, Regional Centre",
+   "Nanoor Khera, Tapovan, Raipur Road",
+   "Dehradun - 248008 (Uttarakhand)"
+  ],
+  "pin": "248008"
+ },
+ "Siliguri": {
+  "address": [
+   "IGNOU Regional Centre",
+   "17/12 J.C. Bose Road, Subhas Pally",
+   "Siliguri - 734001"
+  ],
+  "pin": "734001",
+  "phones": [
+   "0353-2526818"
+  ]
+ },
+ "Karnal": {
+  "email": [
+   "rckarnal@ignou.ac.in"
+  ]
+ }
+}

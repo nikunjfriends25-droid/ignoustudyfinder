@@ -1,0 +1,230 @@
+{
+ "source": "https://www.ignou.ac.in/pages/181",
+ "retrieved_at": "2026-12-02",
+ "rc": {
+  "Agartala": {
+   "state": "Tripura",
+   "zone": "north east"
+  },
+  "Aizwal": {
+   "state": "Mizoram",
+   "zone": "north east"
+  },
+  "Gangtok": {
+   "state": "Sikkim",
+   "zone": "north east"
+  },
+  "Guwahati": {
+   "state": "Assam",
+   "zone": "north east"
+  },
+  "Jorhat": {
+   "state": "Assam",
+   "zone": "north east"
+  },
+  "Imphal": {
+   "state": "Manipur",
+   "zone": "north east"
+  },
+  "Itanagar": {
+   "state": "Arunachal Pradesh",
+   "zone": "north east"
+  },
+  "Kohima": {
+   "state": "Nagaland",
+   "zone": "north east"
+  },
+  "Shillong": {
+   "state": "Meghalaya",
+   "zone": "north east"
+  },
+  "Aligarh": {
+   "state": "Uttar Pradesh",
+   "zone": "north"
+  },
+  "Lucknow": {
+   "state": "Uttar Pradesh",
+   "zone": "north"
+  },
+  "Noida": {
+   "state": "Uttar Pradesh",
+   "zone": "north"
+  },
+  "Varanasi": {
+   "state": "Uttar Pradesh",
+   "zone": "north"
+  },
+  "Delhi 1": {
+   "state": "Delhi",
+   "zone": "north"
+  },
+  "Delhi 2": {
+   "state": "Delhi",
+   "zone": "north"
+  },
+  "Delhi 3": {
+   "state": "Delhi",
+   "zone": "north"
+  },
+  "Dehradun": {
+   "state": "Uttarakhand",
+   "zone": "north"
+  },
+  "Jammu": {
+   "state": "Jammu & Kashmir",
+   "zone": "north"
+  },
+  "Srinagar": {
+   "state": "Jammu & Kashmir",
+   "zone": "north"
+  },
+  "Karnal": {
+   "state": "Haryana",
+   "zone": "north"
+  },
+  "Khanna": {
+   "state": "Punjab",
+   "zone": "north"
+  },
+  "Shimla": {
+   "state": "Himachal Pradesh",
+   "zone": "north"
+  },
+  "Chandigarh": {
+   "state": "Chandigarh",
+   "zone": "north"
+  },
+  "Ahmedabad": {
+   "state": "Gujarat",
+   "zone": "west"
+  },
+  "Rajkot": {
+   "state": "Gujarat",
+   "zone": "west"
+  },
+  "Jaipur": {
+   "state": "Rajasthan",
+   "zone": "west"
+  },
+  "Jodhpur": {
+   "state": "Rajasthan",
+   "zone": "west"
+  },
+  "Pune": {
+   "state": "Maharashtra",
+   "zone": "west"
+  },
+  "Mumbai": {
+   "state": "Maharashtra",
+   "zone": "west"
+  },
+  "Nagpur": {
+   "state": "Maharashtra",
+   "zone": "west"
+  },
+  "Panaji": {
+   "state": "Goa",
+   "zone": "west"
+  },
+  "Bhopal": {
+   "state": "Madhya Pradesh",
+   "zone": "west"
+  },
+  "Jabalpur": {
+   "state": "Madhya Pradesh",
+   "zone": "west"
+  },
+  "Bhubaneshwar": {
+   "state": "Orissa",
+   "zone": "east"
+  },
+  "Koraput": {
+   "state": "Orissa",
+   "zone": "east"
+  },
+  "Patna": {
+   "state": "Bihar",
+   "zone": "east"
+  },
+  "Saharsa": {
+   "state": "Bihar",
+   "zone": "east"
+  },
+  "Darbhanga": {
+   "state": "Bihar",
+   "zone": "east"
+  },
+  "Bhagalpur": {
+   "state": "Bihar",
+   "zone": "east"
+  },
+  "Ranchi": {
+   "state": "Jharkhand",
+   "zone": "east"
+  },
+  "Deoghar": {
+   "state": "Jharkhand",
+   "zone": "east"
+  },
+  "Raipur": {
+   "state": "Chhattisgarh",
+   "zone": "east"
+  },
+  "Kolkata": {
+   "state": "West Bengal",
+   "zone": "east"
+  },
+  "Raghunathganj": {
+   "state": "West Bengal",
+   "zone": "east"
+  },
+  "Siliguri": {
+   "state": "West Bengal",
+   "zone": "east"
+  },
+  "Bangalore": {
+   "state": "Karnataka",
+   "zone": "south"
+  },
+  "Bijapur": {
+   "state": "Karnataka",
+   "zone": "south"
+  },
+  "Chennai": {
+   "state": "Tamil Nadu",
+   "zone": "south"
+  },
+  "Madurai": {
+   "state": "Tamil Nadu",
+   "zone": "south"
+  },
+  "Hyderabad": {
+   "state": "Telangana",
+   "zone": "south"
+  },
+  "Cochin": {
+   "state": "Kerala",
+   "zone": "south"
+  },
+  "Trivandrum": {
+   "state": "Kerala",
+   "zone": "south"
+  },
+  "Vatakara": {
+   "state": "Kerala",
+   "zone": "south"
+  },
+  "Vijayawada": {
+   "state": "Andhra Pradesh",
+   "zone": "south"
+  },
+  "Visakhapatnam": {
+   "state": "Andhra Pradesh",
+   "zone": "south"
+  },
+  "Port Blair": {
+   "state": "Andaman & Nicobar Islands",
+   "zone": "south"
+  }
+ }
+}

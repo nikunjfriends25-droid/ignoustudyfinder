@@ -1,0 +1,13 @@
+[
+  ["v16", "3 Dec 2026", "First public version, at nikunjjambu.in/ignoustudyfinder."],
+  ["v15", "2 Dec 2026", "Guided tour on the main pages."],
+  ["v14", "2 Dec 2026", "Calendar can be filtered by programme, course, year or semester, and shows your own exam dates."],
+  ["v13", "2 Dec 2026", "Centre finder lists the regional and study centres that offer a programme, from IGNOU's admission portal."],
+  ["v12", "2 Dec 2026", "Admission at a glance on programme pages: fee, duration, medium and who can apply."],
+  ["v11", "2 Dec 2026", "Large month calendar with exam days marked."],
+  ["v10", "2 Dec 2026", "Calendar of admission, assignment and exam dates from IGNOU's notices."],
+  ["v9", "2 Dec 2026", "Accuracy fixes and a search box for regional centres."],
+  ["v8", "30 Nov 2026", "Search by ordinary words, clickable rows, and labels for electives and project courses."],
+  ["v7", "30 Nov 2026", "New design and a map of regional centres."],
+  ["v1 to v6", "30 Nov 2026", "Courses, question papers and study material collected, with every paper link checked."]
+]

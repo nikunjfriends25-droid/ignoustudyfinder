@@ -1,0 +1,876 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T17:28:01.389Z",
+  "title": "Design System: IGNOU Study Finder",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#141414",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 89.9)",
+          "oklch(26.4% 0.000 89.9)",
+          "oklch(37.9% 0.000 89.9)",
+          "oklch(49.3% 0.000 89.9)",
+          "oklch(60.7% 0.000 89.9)",
+          "oklch(72.1% 0.000 89.9)",
+          "oklch(83.6% 0.000 89.9)",
+          "oklch(95.0% 0.000 89.9)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 89.9)",
+          "oklch(26.4% 0.000 89.9)",
+          "oklch(37.9% 0.000 89.9)",
+          "oklch(49.3% 0.000 89.9)",
+          "oklch(60.7% 0.000 89.9)",
+          "oklch(72.1% 0.000 89.9)",
+          "oklch(83.6% 0.000 89.9)",
+          "oklch(95.0% 0.000 89.9)"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Sheet",
+        "canonical": "#f2f2ef",
+        "tonalRamp": [
+          "oklch(15.0% 0.004 106.5)",
+          "oklch(26.4% 0.004 106.5)",
+          "oklch(37.9% 0.004 106.5)",
+          "oklch(49.3% 0.004 106.5)",
+          "oklch(60.7% 0.004 106.5)",
+          "oklch(72.1% 0.004 106.5)",
+          "oklch(83.6% 0.004 106.5)",
+          "oklch(95.0% 0.004 106.5)"
+        ]
+      },
+      "mute": {
+        "role": "neutral",
+        "displayName": "Mute",
+        "canonical": "#4d4d4d",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 89.9)",
+          "oklch(26.4% 0.000 89.9)",
+          "oklch(37.9% 0.000 89.9)",
+          "oklch(49.3% 0.000 89.9)",
+          "oklch(60.7% 0.000 89.9)",
+          "oklch(72.1% 0.000 89.9)",
+          "oklch(83.6% 0.000 89.9)",
+          "oklch(95.0% 0.000 89.9)"
+        ]
+      },
+      "highlighter": {
+        "role": "secondary",
+        "displayName": "Highlighter Yellow",
+        "canonical": "#ffc20e",
+        "tonalRamp": [
+          "oklch(15.0% 0.172 85.3)",
+          "oklch(26.4% 0.172 85.3)",
+          "oklch(37.9% 0.172 85.3)",
+          "oklch(49.3% 0.172 85.3)",
+          "oklch(60.7% 0.172 85.3)",
+          "oklch(72.1% 0.172 85.3)",
+          "oklch(83.6% 0.172 85.3)",
+          "oklch(95.0% 0.172 85.3)"
+        ]
+      },
+      "ok": {
+        "role": "tertiary",
+        "displayName": "Stamp Green",
+        "canonical": "#0a6b34",
+        "tonalRamp": [
+          "oklch(15.0% 0.120 151.3)",
+          "oklch(26.4% 0.120 151.3)",
+          "oklch(37.9% 0.120 151.3)",
+          "oklch(49.3% 0.120 151.3)",
+          "oklch(60.7% 0.120 151.3)",
+          "oklch(72.1% 0.120 151.3)",
+          "oklch(83.6% 0.120 151.3)",
+          "oklch(95.0% 0.120 151.3)"
+        ]
+      },
+      "ok-bg": {
+        "role": "tertiary",
+        "displayName": "Stamp Green Ground",
+        "canonical": "#e3f1e8",
+        "tonalRamp": [
+          "oklch(15.0% 0.019 157.9)",
+          "oklch(26.4% 0.019 157.9)",
+          "oklch(37.9% 0.019 157.9)",
+          "oklch(49.3% 0.019 157.9)",
+          "oklch(60.7% 0.019 157.9)",
+          "oklch(72.1% 0.019 157.9)",
+          "oklch(83.6% 0.019 157.9)",
+          "oklch(95.0% 0.019 157.9)"
+        ]
+      },
+      "bad": {
+        "role": "tertiary",
+        "displayName": "Stamp Red",
+        "canonical": "#b3121d",
+        "tonalRamp": [
+          "oklch(15.0% 0.190 25.9)",
+          "oklch(26.4% 0.190 25.9)",
+          "oklch(37.9% 0.190 25.9)",
+          "oklch(49.3% 0.190 25.9)",
+          "oklch(60.7% 0.190 25.9)",
+          "oklch(72.1% 0.190 25.9)",
+          "oklch(83.6% 0.190 25.9)",
+          "oklch(95.0% 0.190 25.9)"
+        ]
+      },
+      "bad-bg": {
+        "role": "tertiary",
+        "displayName": "Stamp Red Ground",
+        "canonical": "#fbe7e8",
+        "tonalRamp": [
+          "oklch(15.0% 0.022 14.1)",
+          "oklch(26.4% 0.022 14.1)",
+          "oklch(37.9% 0.022 14.1)",
+          "oklch(49.3% 0.022 14.1)",
+          "oklch(60.7% 0.022 14.1)",
+          "oklch(72.1% 0.022 14.1)",
+          "oklch(83.6% 0.022 14.1)",
+          "oklch(95.0% 0.022 14.1)"
+        ]
+      },
+      "gap": {
+        "role": "tertiary",
+        "displayName": "Stamp Grey",
+        "canonical": "#5c5c5c",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 89.9)",
+          "oklch(26.4% 0.000 89.9)",
+          "oklch(37.9% 0.000 89.9)",
+          "oklch(49.3% 0.000 89.9)",
+          "oklch(60.7% 0.000 89.9)",
+          "oklch(72.1% 0.000 89.9)",
+          "oklch(83.6% 0.000 89.9)",
+          "oklch(95.0% 0.000 89.9)"
+        ]
+      },
+      "gap-bg": {
+        "role": "tertiary",
+        "displayName": "Stamp Grey Ground",
+        "canonical": "#ececea",
+        "tonalRamp": [
+          "oklch(15.0% 0.003 106.5)",
+          "oklch(26.4% 0.003 106.5)",
+          "oklch(37.9% 0.003 106.5)",
+          "oklch(49.3% 0.003 106.5)",
+          "oklch(60.7% 0.003 106.5)",
+          "oklch(72.1% 0.003 106.5)",
+          "oklch(83.6% 0.003 106.5)",
+          "oklch(95.0% 0.003 106.5)"
+        ]
+      },
+      "placeholder": {
+        "role": "neutral",
+        "displayName": "Placeholder Grey",
+        "canonical": "#8a8a86",
+        "tonalRamp": [
+          "oklch(15.0% 0.006 106.6)",
+          "oklch(26.4% 0.006 106.6)",
+          "oklch(37.9% 0.006 106.6)",
+          "oklch(49.3% 0.006 106.6)",
+          "oklch(60.7% 0.006 106.6)",
+          "oklch(72.1% 0.006 106.6)",
+          "oklch(83.6% 0.006 106.6)",
+          "oklch(95.0% 0.006 106.6)"
+        ]
+      },
+      "dark-ink": {
+        "role": "neutral",
+        "displayName": "Dark Ink",
+        "canonical": "#f2f2ef",
+        "tonalRamp": [
+          "oklch(15.0% 0.004 106.5)",
+          "oklch(26.4% 0.004 106.5)",
+          "oklch(37.9% 0.004 106.5)",
+          "oklch(49.3% 0.004 106.5)",
+          "oklch(60.7% 0.004 106.5)",
+          "oklch(72.1% 0.004 106.5)",
+          "oklch(83.6% 0.004 106.5)",
+          "oklch(95.0% 0.004 106.5)"
+        ]
+      },
+      "dark-paper": {
+        "role": "neutral",
+        "displayName": "Dark Paper",
+        "canonical": "#121212",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 89.9)",
+          "oklch(26.4% 0.000 89.9)",
+          "oklch(37.9% 0.000 89.9)",
+          "oklch(49.3% 0.000 89.9)",
+          "oklch(60.7% 0.000 89.9)",
+          "oklch(72.1% 0.000 89.9)",
+          "oklch(83.6% 0.000 89.9)",
+          "oklch(95.0% 0.000 89.9)"
+        ]
+      },
+      "dark-sheet": {
+        "role": "neutral",
+        "displayName": "Dark Sheet",
+        "canonical": "#1c1c1c",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 89.9)",
+          "oklch(26.4% 0.000 89.9)",
+          "oklch(37.9% 0.000 89.9)",
+          "oklch(49.3% 0.000 89.9)",
+          "oklch(60.7% 0.000 89.9)",
+          "oklch(72.1% 0.000 89.9)",
+          "oklch(83.6% 0.000 89.9)",
+          "oklch(95.0% 0.000 89.9)"
+        ]
+      },
+      "dark-mute": {
+        "role": "neutral",
+        "displayName": "Dark Mute",
+        "canonical": "#b8b8b4",
+        "tonalRamp": [
+          "oklch(15.0% 0.006 106.5)",
+          "oklch(26.4% 0.006 106.5)",
+          "oklch(37.9% 0.006 106.5)",
+          "oklch(49.3% 0.006 106.5)",
+          "oklch(60.7% 0.006 106.5)",
+          "oklch(72.1% 0.006 106.5)",
+          "oklch(83.6% 0.006 106.5)",
+          "oklch(95.0% 0.006 106.5)"
+        ]
+      },
+      "dark-ok": {
+        "role": "tertiary",
+        "displayName": "Dark Stamp Green",
+        "canonical": "#5fd28e",
+        "tonalRamp": [
+          "oklch(15.0% 0.144 155.0)",
+          "oklch(26.4% 0.144 155.0)",
+          "oklch(37.9% 0.144 155.0)",
+          "oklch(49.3% 0.144 155.0)",
+          "oklch(60.7% 0.144 155.0)",
+          "oklch(72.1% 0.144 155.0)",
+          "oklch(83.6% 0.144 155.0)",
+          "oklch(95.0% 0.144 155.0)"
+        ]
+      },
+      "dark-ok-bg": {
+        "role": "tertiary",
+        "displayName": "Dark Stamp Green Ground",
+        "canonical": "#10261a",
+        "tonalRamp": [
+          "oklch(15.0% 0.037 158.3)",
+          "oklch(26.4% 0.037 158.3)",
+          "oklch(37.9% 0.037 158.3)",
+          "oklch(49.3% 0.037 158.3)",
+          "oklch(60.7% 0.037 158.3)",
+          "oklch(72.1% 0.037 158.3)",
+          "oklch(83.6% 0.037 158.3)",
+          "oklch(95.0% 0.037 158.3)"
+        ]
+      },
+      "dark-bad": {
+        "role": "tertiary",
+        "displayName": "Dark Stamp Red",
+        "canonical": "#ff8a8f",
+        "tonalRamp": [
+          "oklch(15.0% 0.142 18.3)",
+          "oklch(26.4% 0.142 18.3)",
+          "oklch(37.9% 0.142 18.3)",
+          "oklch(49.3% 0.142 18.3)",
+          "oklch(60.7% 0.142 18.3)",
+          "oklch(72.1% 0.142 18.3)",
+          "oklch(83.6% 0.142 18.3)",
+          "oklch(95.0% 0.142 18.3)"
+        ]
+      },
+      "dark-bad-bg": {
+        "role": "tertiary",
+        "displayName": "Dark Stamp Red Ground",
+        "canonical": "#2c1214",
+        "tonalRamp": [
+          "oklch(15.0% 0.043 16.4)",
+          "oklch(26.4% 0.043 16.4)",
+          "oklch(37.9% 0.043 16.4)",
+          "oklch(49.3% 0.043 16.4)",
+          "oklch(60.7% 0.043 16.4)",
+          "oklch(72.1% 0.043 16.4)",
+          "oklch(83.6% 0.043 16.4)",
+          "oklch(95.0% 0.043 16.4)"
+        ]
+      },
+      "dark-gap": {
+        "role": "tertiary",
+        "displayName": "Dark Stamp Grey",
+        "canonical": "#a9a9a6",
+        "tonalRamp": [
+          "oklch(15.0% 0.004 106.5)",
+          "oklch(26.4% 0.004 106.5)",
+          "oklch(37.9% 0.004 106.5)",
+          "oklch(49.3% 0.004 106.5)",
+          "oklch(60.7% 0.004 106.5)",
+          "oklch(72.1% 0.004 106.5)",
+          "oklch(83.6% 0.004 106.5)",
+          "oklch(95.0% 0.004 106.5)"
+        ]
+      },
+      "dark-gap-bg": {
+        "role": "tertiary",
+        "displayName": "Dark Stamp Grey Ground",
+        "canonical": "#242424",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 89.9)",
+          "oklch(26.4% 0.000 89.9)",
+          "oklch(37.9% 0.000 89.9)",
+          "oklch(49.3% 0.000 89.9)",
+          "oklch(60.7% 0.000 89.9)",
+          "oklch(72.1% 0.000 89.9)",
+          "oklch(83.6% 0.000 89.9)",
+          "oklch(95.0% 0.000 89.9)"
+        ]
+      },
+      "stock-0": {
+        "role": "primary",
+        "displayName": "School Stock 0",
+        "canonical": "#E4002B",
+        "tonalRamp": [
+          "oklch(15.0% 0.200 23.9)",
+          "oklch(26.4% 0.200 23.9)",
+          "oklch(37.9% 0.200 23.9)",
+          "oklch(49.3% 0.200 23.9)",
+          "oklch(60.7% 0.200 23.9)",
+          "oklch(72.1% 0.200 23.9)",
+          "oklch(83.6% 0.200 23.9)",
+          "oklch(95.0% 0.200 23.9)"
+        ]
+      },
+      "stock-1": {
+        "role": "primary",
+        "displayName": "School Stock 1",
+        "canonical": "#FFC20E",
+        "tonalRamp": [
+          "oklch(15.0% 0.172 85.3)",
+          "oklch(26.4% 0.172 85.3)",
+          "oklch(37.9% 0.172 85.3)",
+          "oklch(49.3% 0.172 85.3)",
+          "oklch(60.7% 0.172 85.3)",
+          "oklch(72.1% 0.172 85.3)",
+          "oklch(83.6% 0.172 85.3)",
+          "oklch(95.0% 0.172 85.3)"
+        ]
+      },
+      "stock-2": {
+        "role": "primary",
+        "displayName": "School Stock 2",
+        "canonical": "#00843D",
+        "tonalRamp": [
+          "oklch(15.0% 0.146 150.6)",
+          "oklch(26.4% 0.146 150.6)",
+          "oklch(37.9% 0.146 150.6)",
+          "oklch(49.3% 0.146 150.6)",
+          "oklch(60.7% 0.146 150.6)",
+          "oklch(72.1% 0.146 150.6)",
+          "oklch(83.6% 0.146 150.6)",
+          "oklch(95.0% 0.146 150.6)"
+        ]
+      },
+      "stock-3": {
+        "role": "primary",
+        "displayName": "School Stock 3",
+        "canonical": "#0057B8",
+        "tonalRamp": [
+          "oklch(15.0% 0.169 257.2)",
+          "oklch(26.4% 0.169 257.2)",
+          "oklch(37.9% 0.169 257.2)",
+          "oklch(49.3% 0.169 257.2)",
+          "oklch(60.7% 0.169 257.2)",
+          "oklch(72.1% 0.169 257.2)",
+          "oklch(83.6% 0.169 257.2)",
+          "oklch(95.0% 0.169 257.2)"
+        ]
+      },
+      "stock-4": {
+        "role": "primary",
+        "displayName": "School Stock 4",
+        "canonical": "#F26522",
+        "tonalRamp": [
+          "oklch(15.0% 0.189 42.0)",
+          "oklch(26.4% 0.189 42.0)",
+          "oklch(37.9% 0.189 42.0)",
+          "oklch(49.3% 0.189 42.0)",
+          "oklch(60.7% 0.189 42.0)",
+          "oklch(72.1% 0.189 42.0)",
+          "oklch(83.6% 0.189 42.0)",
+          "oklch(95.0% 0.189 42.0)"
+        ]
+      },
+      "stock-5": {
+        "role": "primary",
+        "displayName": "School Stock 5",
+        "canonical": "#7B2D8E",
+        "tonalRamp": [
+          "oklch(15.0% 0.164 319.2)",
+          "oklch(26.4% 0.164 319.2)",
+          "oklch(37.9% 0.164 319.2)",
+          "oklch(49.3% 0.164 319.2)",
+          "oklch(60.7% 0.164 319.2)",
+          "oklch(72.1% 0.164 319.2)",
+          "oklch(83.6% 0.164 319.2)",
+          "oklch(95.0% 0.164 319.2)"
+        ]
+      },
+      "stock-6": {
+        "role": "primary",
+        "displayName": "School Stock 6",
+        "canonical": "#00A3AD",
+        "tonalRamp": [
+          "oklch(15.0% 0.111 202.5)",
+          "oklch(26.4% 0.111 202.5)",
+          "oklch(37.9% 0.111 202.5)",
+          "oklch(49.3% 0.111 202.5)",
+          "oklch(60.7% 0.111 202.5)",
+          "oklch(72.1% 0.111 202.5)",
+          "oklch(83.6% 0.111 202.5)",
+          "oklch(95.0% 0.111 202.5)"
+        ]
+      },
+      "stock-7": {
+        "role": "primary",
+        "displayName": "School Stock 7",
+        "canonical": "#C4126F",
+        "tonalRamp": [
+          "oklch(15.0% 0.200 357.4)",
+          "oklch(26.4% 0.200 357.4)",
+          "oklch(37.9% 0.200 357.4)",
+          "oklch(49.3% 0.200 357.4)",
+          "oklch(60.7% 0.200 357.4)",
+          "oklch(72.1% 0.200 357.4)",
+          "oklch(83.6% 0.200 357.4)",
+          "oklch(95.0% 0.200 357.4)"
+        ]
+      },
+      "stock-8": {
+        "role": "primary",
+        "displayName": "School Stock 8",
+        "canonical": "#8DC63F",
+        "tonalRamp": [
+          "oklch(15.0% 0.174 129.6)",
+          "oklch(26.4% 0.174 129.6)",
+          "oklch(37.9% 0.174 129.6)",
+          "oklch(49.3% 0.174 129.6)",
+          "oklch(60.7% 0.174 129.6)",
+          "oklch(72.1% 0.174 129.6)",
+          "oklch(83.6% 0.174 129.6)",
+          "oklch(95.0% 0.174 129.6)"
+        ]
+      },
+      "stock-9": {
+        "role": "primary",
+        "displayName": "School Stock 9",
+        "canonical": "#1B365D",
+        "tonalRamp": [
+          "oklch(15.0% 0.077 257.7)",
+          "oklch(26.4% 0.077 257.7)",
+          "oklch(37.9% 0.077 257.7)",
+          "oklch(49.3% 0.077 257.7)",
+          "oklch(60.7% 0.077 257.7)",
+          "oklch(72.1% 0.077 257.7)",
+          "oklch(83.6% 0.077 257.7)",
+          "oklch(95.0% 0.077 257.7)"
+        ]
+      },
+      "stock-10": {
+        "role": "primary",
+        "displayName": "School Stock 10",
+        "canonical": "#7A4A2A",
+        "tonalRamp": [
+          "oklch(15.0% 0.080 53.1)",
+          "oklch(26.4% 0.080 53.1)",
+          "oklch(37.9% 0.080 53.1)",
+          "oklch(49.3% 0.080 53.1)",
+          "oklch(60.7% 0.080 53.1)",
+          "oklch(72.1% 0.080 53.1)",
+          "oklch(83.6% 0.080 53.1)",
+          "oklch(95.0% 0.080 53.1)"
+        ]
+      },
+      "stock-11": {
+        "role": "primary",
+        "displayName": "School Stock 11",
+        "canonical": "#F7A600",
+        "tonalRamp": [
+          "oklch(15.0% 0.166 74.1)",
+          "oklch(26.4% 0.166 74.1)",
+          "oklch(37.9% 0.166 74.1)",
+          "oklch(49.3% 0.166 74.1)",
+          "oklch(60.7% 0.166 74.1)",
+          "oklch(72.1% 0.166 74.1)",
+          "oklch(83.6% 0.166 74.1)",
+          "oklch(95.0% 0.166 74.1)"
+        ]
+      },
+      "stock-12": {
+        "role": "primary",
+        "displayName": "School Stock 12",
+        "canonical": "#006F44",
+        "tonalRamp": [
+          "oklch(15.0% 0.111 158.2)",
+          "oklch(26.4% 0.111 158.2)",
+          "oklch(37.9% 0.111 158.2)",
+          "oklch(49.3% 0.111 158.2)",
+          "oklch(60.7% 0.111 158.2)",
+          "oklch(72.1% 0.111 158.2)",
+          "oklch(83.6% 0.111 158.2)",
+          "oklch(95.0% 0.111 158.2)"
+        ]
+      },
+      "stock-13": {
+        "role": "primary",
+        "displayName": "School Stock 13",
+        "canonical": "#2E9BD6",
+        "tonalRamp": [
+          "oklch(15.0% 0.129 237.8)",
+          "oklch(26.4% 0.129 237.8)",
+          "oklch(37.9% 0.129 237.8)",
+          "oklch(49.3% 0.129 237.8)",
+          "oklch(60.7% 0.129 237.8)",
+          "oklch(72.1% 0.129 237.8)",
+          "oklch(83.6% 0.129 237.8)",
+          "oklch(95.0% 0.129 237.8)"
+        ]
+      },
+      "stock-14": {
+        "role": "primary",
+        "displayName": "School Stock 14",
+        "canonical": "#6D2077",
+        "tonalRamp": [
+          "oklch(15.0% 0.153 322.9)",
+          "oklch(26.4% 0.153 322.9)",
+          "oklch(37.9% 0.153 322.9)",
+          "oklch(49.3% 0.153 322.9)",
+          "oklch(60.7% 0.153 322.9)",
+          "oklch(72.1% 0.153 322.9)",
+          "oklch(83.6% 0.153 322.9)",
+          "oklch(95.0% 0.153 322.9)"
+        ]
+      },
+      "stock-15": {
+        "role": "primary",
+        "displayName": "School Stock 15",
+        "canonical": "#E35205",
+        "tonalRamp": [
+          "oklch(15.0% 0.193 40.6)",
+          "oklch(26.4% 0.193 40.6)",
+          "oklch(37.9% 0.193 40.6)",
+          "oklch(49.3% 0.193 40.6)",
+          "oklch(60.7% 0.193 40.6)",
+          "oklch(72.1% 0.193 40.6)",
+          "oklch(83.6% 0.193 40.6)",
+          "oklch(95.0% 0.193 40.6)"
+        ]
+      },
+      "stock-16": {
+        "role": "primary",
+        "displayName": "School Stock 16",
+        "canonical": "#00778B",
+        "tonalRamp": [
+          "oklch(15.0% 0.092 214.8)",
+          "oklch(26.4% 0.092 214.8)",
+          "oklch(37.9% 0.092 214.8)",
+          "oklch(49.3% 0.092 214.8)",
+          "oklch(60.7% 0.092 214.8)",
+          "oklch(72.1% 0.092 214.8)",
+          "oklch(83.6% 0.092 214.8)",
+          "oklch(95.0% 0.092 214.8)"
+        ]
+      },
+      "stock-17": {
+        "role": "primary",
+        "displayName": "School Stock 17",
+        "canonical": "#55626B",
+        "tonalRamp": [
+          "oklch(15.0% 0.022 238.2)",
+          "oklch(26.4% 0.022 238.2)",
+          "oklch(37.9% 0.022 238.2)",
+          "oklch(49.3% 0.022 238.2)",
+          "oklch(60.7% 0.022 238.2)",
+          "oklch(72.1% 0.022 238.2)",
+          "oklch(83.6% 0.022 238.2)",
+          "oklch(95.0% 0.022 238.2)"
+        ]
+      },
+      "stock-18": {
+        "role": "primary",
+        "displayName": "School Stock 18",
+        "canonical": "#F49AC1",
+        "tonalRamp": [
+          "oklch(15.0% 0.117 352.6)",
+          "oklch(26.4% 0.117 352.6)",
+          "oklch(37.9% 0.117 352.6)",
+          "oklch(49.3% 0.117 352.6)",
+          "oklch(60.7% 0.117 352.6)",
+          "oklch(72.1% 0.117 352.6)",
+          "oklch(83.6% 0.117 352.6)",
+          "oklch(95.0% 0.117 352.6)"
+        ]
+      },
+      "stock-19": {
+        "role": "primary",
+        "displayName": "School Stock 19",
+        "canonical": "#8C6D1F",
+        "tonalRamp": [
+          "oklch(15.0% 0.100 85.9)",
+          "oklch(26.4% 0.100 85.9)",
+          "oklch(37.9% 0.100 85.9)",
+          "oklch(49.3% 0.100 85.9)",
+          "oklch(60.7% 0.100 85.9)",
+          "oklch(72.1% 0.100 85.9)",
+          "oklch(83.6% 0.100 85.9)",
+          "oklch(95.0% 0.100 85.9)"
+        ]
+      },
+      "stock-20": {
+        "role": "primary",
+        "displayName": "School Stock 20",
+        "canonical": "#4B3F99",
+        "tonalRamp": [
+          "oklch(15.0% 0.141 284.9)",
+          "oklch(26.4% 0.141 284.9)",
+          "oklch(37.9% 0.141 284.9)",
+          "oklch(49.3% 0.141 284.9)",
+          "oklch(60.7% 0.141 284.9)",
+          "oklch(72.1% 0.141 284.9)",
+          "oklch(83.6% 0.141 284.9)",
+          "oklch(95.0% 0.141 284.9)"
+        ]
+      },
+      "stock-none": {
+        "role": "primary",
+        "displayName": "Unassigned Stock",
+        "canonical": "#3d3d3a",
+        "tonalRamp": [
+          "oklch(15.0% 0.005 106.7)",
+          "oklch(26.4% 0.005 106.7)",
+          "oklch(37.9% 0.005 106.7)",
+          "oklch(49.3% 0.005 106.7)",
+          "oklch(60.7% 0.005 106.7)",
+          "oklch(72.1% 0.005 106.7)",
+          "oklch(83.6% 0.005 106.7)",
+          "oklch(95.0% 0.005 106.7)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Course code in exam-form cells on a cover."
+      },
+      "display-long": {
+        "displayName": "Display (long code)",
+        "purpose": "Codes over nine characters."
+      },
+      "field": {
+        "displayName": "Field",
+        "purpose": "Text typed into the home search field."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page title on non-cover pages."
+      },
+      "headline-programme": {
+        "displayName": "Programme Name",
+        "purpose": "Programme title on programme covers."
+      },
+      "headline-label": {
+        "displayName": "Field Label",
+        "purpose": "Home page title shrunk to label the search field."
+      },
+      "title-plate": {
+        "displayName": "Plate",
+        "purpose": "Reversed section heads on the back cover."
+      },
+      "title-sub": {
+        "displayName": "Sub-head",
+        "purpose": "Ruled sub-sections, result groups, archive toggles."
+      },
+      "title-course": {
+        "displayName": "Course Title",
+        "purpose": "Course name under the code on a cover."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Prose, max 68ch, tabular numerals."
+      },
+      "table": {
+        "displayName": "Table",
+        "purpose": "One size for every table cell."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase table column headers in mute."
+      },
+      "stamp": {
+        "displayName": "Stamp",
+        "purpose": "Link status marks."
+      }
+    },
+    "shadows": [
+      {
+        "name": "field-focus",
+        "value": "inset 0 0 0 2px var(--rule)",
+        "purpose": "The only box-shadow: thickens the search field border on focus. No elevation shadows exist."
+      }
+    ],
+    "motion": [
+      {
+        "name": "stamp-press",
+        "value": "press 150ms ease-out (scale 1.12 to 1)",
+        "purpose": "Status stamps in fresh search results; off under reduced motion."
+      },
+      {
+        "name": "cell-fill",
+        "value": "fill 150ms ease-out (scale 1.15 to 1); background/color 120ms ease-out",
+        "purpose": "Preview cells as characters are typed; off under reduced motion."
+      },
+      {
+        "name": "press-down",
+        "value": "translateY(1px) on :active",
+        "purpose": "Download button press."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone-max",
+        "value": "40rem"
+      },
+      {
+        "name": "two-column-centres",
+        "value": "44rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Download Button",
+      "kind": "button",
+      "refersTo": "button-download",
+      "description": "The one primary action per row, alone in its cell.",
+      "html": "<a class=\"ds-dl\" href=\"#\"><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M8 1.5v9M3.8 6.6 8 10.8l4.2-4.2M2 14.5h12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"square\"/></svg>Question paper <small>0.4 MB</small></a>",
+      "css": ".ds-dl{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;padding:.5rem .9rem;background:#141414;color:#fff;border:2px solid #141414;font:700 1rem/1.5 system-ui,-apple-system,\"Segoe UI\",Roboto,\"Noto Sans\",sans-serif;text-decoration:none;white-space:nowrap}.ds-dl svg{width:1rem;height:1rem;flex:none}.ds-dl small{color:inherit;opacity:.8;font-weight:600}.ds-dl:hover{background:#fff;color:#141414}.ds-dl:focus-visible{outline:3px solid currentColor;outline-offset:3px}.ds-dl:active{transform:translateY(1px)}"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "field-search",
+      "description": "The search box is the cover title.",
+      "html": "<input class=\"ds-field\" type=\"search\" placeholder=\"MWG-101\" aria-label=\"Course code\">",
+      "css": ".ds-field{width:100%;font:400 clamp(2.5rem,10vw,4rem)/1.05 \"Anton\",\"Arial Narrow\",\"Roboto Condensed\",sans-serif-condensed,Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em;padding:.55rem .7rem .45rem;border:3px solid #141414;border-radius:0;background:#fff;color:#141414;caret-color:#b3121d;-webkit-appearance:none;appearance:none}.ds-field::placeholder{color:#8a8a86;opacity:1}.ds-field:focus{outline:none;box-shadow:inset 0 0 0 2px #141414}"
+    },
+    {
+      "name": "Masthead Nav",
+      "kind": "nav",
+      "description": "Brand in Anton, five text links, 3px rule beneath.",
+      "html": "<header class=\"ds-mast\"><a class=\"ds-brand\" href=\"#\">IGNOU Study Finder<span>Unofficial student aid</span></a><nav class=\"ds-nav\"><a href=\"#\" aria-current=\"page\">Search</a><a href=\"#\">Schools</a><a href=\"#\">Centres</a><a href=\"#\">Coverage</a><a href=\"#\">About</a></nav></header>",
+      "css": ".ds-mast{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.25rem 1.25rem;padding:.7rem 1rem .6rem;border-bottom:3px solid #141414;background:#fff;color:#141414}.ds-brand{font:400 1.35rem/1 \"Anton\",\"Arial Narrow\",\"Roboto Condensed\",sans-serif-condensed,Impact,sans-serif;text-transform:uppercase;text-decoration:none;letter-spacing:.02em;color:inherit}.ds-brand span{font:600 .72rem/1 system-ui,-apple-system,\"Segoe UI\",Roboto,\"Noto Sans\",sans-serif;text-transform:none;color:#4d4d4d;margin-left:.5rem}.ds-nav{display:flex;flex-wrap:wrap;gap:.1rem 1rem;font:600 .95rem/1.5 system-ui,-apple-system,\"Segoe UI\",Roboto,\"Noto Sans\",sans-serif}.ds-nav a{color:inherit;text-decoration:none;padding:.35rem 0}.ds-nav a:hover,.ds-nav a[aria-current]{text-decoration:underline;text-decoration-thickness:.14em;text-underline-offset:.18em}.ds-nav a:focus-visible{outline:3px solid currentColor;outline-offset:3px}"
+    },
+    {
+      "name": "Status Stamps",
+      "kind": "chip",
+      "refersTo": "stamp-ok",
+      "description": "Link health as rubber-stamp marks with the check date.",
+      "html": "<span class=\"ds-stamp ds-ok\">Working <i>30 NOV 26</i></span> <span class=\"ds-stamp ds-bad\">Not working <i>30 NOV 26</i></span> <span class=\"ds-stamp ds-gap\">No file on eGyanKosh</span>",
+      "css": ".ds-stamp{display:inline-block;font:400 .82rem/1 \"Anton\",\"Arial Narrow\",\"Roboto Condensed\",sans-serif-condensed,Impact,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:.3rem .45rem .26rem;border:2px solid currentColor;white-space:nowrap;margin:.3rem}.ds-stamp i{font-style:normal;opacity:.85}.ds-ok{color:#0a6b34;background:#e3f1e8;transform:rotate(-1.2deg)}.ds-bad{color:#b3121d;background:#fbe7e8;transform:rotate(-2.6deg)}.ds-gap{color:#5c5c5c;background:#ececea;transform:rotate(-.6deg)}"
+    },
+    {
+      "name": "Cover Chips",
+      "kind": "chip",
+      "refersTo": "chip-fact",
+      "description": "Outlined fact chips and reversed link chips on a school-stock cover.",
+      "html": "<ul class=\"ds-facts\"><li class=\"ds-on\"><a href=\"#\">School of Gender and Development Studies</a></li><li>8 credits</li><li>Theory</li><li class=\"ds-on\"><a href=\"#\">MAWGSR</a> <span>Year 1</span></li></ul>",
+      "css": ".ds-facts{display:flex;flex-wrap:wrap;gap:.4rem;margin:0;padding:1rem;list-style:none;background:#C4126F;color:#fff;font:700 .85rem/1.5 system-ui,-apple-system,\"Segoe UI\",Roboto,\"Noto Sans\",sans-serif}.ds-facts li{border:2px solid currentColor;padding:.2rem .55rem}.ds-facts a{color:inherit;text-decoration:none}.ds-facts a:hover{text-decoration:underline}.ds-facts a:focus-visible{outline:3px solid currentColor;outline-offset:3px}.ds-facts .ds-on{background:#fff;color:#C4126F;border-color:#fff}"
+    },
+    {
+      "name": "Course Cover",
+      "kind": "custom",
+      "description": "Full-bleed school stock, code in exam-form cells, course title beneath.",
+      "html": "<section class=\"ds-cover\"><h1 class=\"ds-cells\" aria-label=\"MWG-101\"><span>M</span><span>W</span><span>G</span><span class=\"ds-d\">-</span><span>1</span><span>0</span><span>1</span></h1><p class=\"ds-ctitle\">Gender and Development: Concepts and Theories</p></section>",
+      "css": ".ds-cover{background:#C4126F;color:#fff;padding:1.4rem 1rem 1.6rem}.ds-cells{display:flex;flex-wrap:wrap;margin:0;font:400 clamp(2.6rem,15vw,6rem)/1 \"Anton\",\"Arial Narrow\",\"Roboto Condensed\",sans-serif-condensed,Impact,sans-serif}.ds-cells span{display:inline-grid;place-items:center;min-width:.78em;height:1.18em;padding:0 .06em;border:.045em solid currentColor;margin-right:-.045em;text-transform:uppercase}.ds-cells .ds-d{min-width:.42em}.ds-ctitle{font:700 clamp(1.2rem,4.6vw,1.75rem)/1.2 system-ui,-apple-system,\"Segoe UI\",Roboto,\"Noto Sans\",sans-serif;margin:.9rem 0 0;max-width:34ch}"
+    },
+    {
+      "name": "Back-Cover Plate",
+      "kind": "custom",
+      "refersTo": "plate",
+      "description": "Reversed ink bar heading each back-cover section.",
+      "html": "<h2 class=\"ds-plate\">Question papers <b>tap Download to open the PDF</b></h2>",
+      "css": ".ds-plate{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem 1rem;background:#141414;color:#fff;padding:.6rem .8rem;margin:0;font:400 1.5rem/1 \"Anton\",\"Arial Narrow\",\"Roboto Condensed\",sans-serif-condensed,Impact,sans-serif;text-transform:uppercase}.ds-plate b{font:700 .85rem/1.2 system-ui,-apple-system,\"Segoe UI\",Roboto,\"Noto Sans\",sans-serif;text-transform:none}"
+    },
+    {
+      "name": "School Spines",
+      "kind": "custom",
+      "refersTo": "spine",
+      "description": "Shelf of school stocks, edges staggered like stacked booklets.",
+      "html": "<ul class=\"ds-spines\"><li style=\"--s:#E4002B;--o:#fff\"><a href=\"#\"><span>Agriculture</span><small>19 programmes</small></a></li><li style=\"--s:#FFC20E;--o:#141414\"><a href=\"#\"><span>Continuing Education</span><small>28 programmes</small></a></li><li style=\"--s:#00843D;--o:#fff\"><a href=\"#\"><span>Computer and Information Sciences</span><small>11 programmes</small></a></li></ul>",
+      "css": ".ds-spines{list-style:none;margin:0;padding:0}.ds-spines li+li{margin-top:2px}.ds-spines a{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;background:var(--s);color:var(--o);text-decoration:none;padding:.7rem .8rem .6rem}.ds-spines span{font:400 clamp(1rem,3.6vw,1.3rem)/1.05 \"Anton\",\"Arial Narrow\",\"Roboto Condensed\",sans-serif-condensed,Impact,sans-serif;text-transform:uppercase}.ds-spines small{font:700 .9rem/1 system-ui,-apple-system,\"Segoe UI\",Roboto,\"Noto Sans\",sans-serif;white-space:nowrap;opacity:.9}.ds-spines a:hover span{text-decoration:underline;text-decoration-thickness:.1em}.ds-spines a:focus-visible{outline:3px solid #141414;outline-offset:3px}.ds-spines li:nth-child(1){margin-right:.9rem}.ds-spines li:nth-child(2){margin-right:1.8rem}.ds-spines li:nth-child(3){margin-left:.5rem}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Guide-Book Cover",
+    "overview": "Every course, programme and school page is the cover of a cheap exam-help booklet: a full-bleed field of flat cover-board in the school's own colour, the course code set huge in a heavy condensed face inside ruled exam-form character cells. Turn the page and you are on the back cover, ink on white, where a single-size table lists every paper and the health of each link is stamped on in rubber-stamp marks. The student already knows this language from the booklets sold outside study centres; the system borrows it so the site reads as a tool, not a portal.\n\nDensity is high and plain. Rank comes from weight, capitals and reversal, not from a ladder of sizes. Everything is flat: square corners, black rules, no gradients, no drop shadows. The only imperfection is deliberate and physical: stamps sit a degree or two off true, and school spines on the shelf stagger like a stack of booklets that never lines up. The system refuses the blue-header university portal with a card grid, and the cluttered ad-mirror.\n\nDark mode follows the OS. The back cover inverts to an ink ground; the cover stock stays the same, because a printed cover does not change colour at night.",
+    "keyCharacteristics": [
+      "One flat, saturated cover stock per school (21 stocks), text colour picked by contrast, never a gradient.",
+      "Codes in ruled character cells, in Anton, uppercase.",
+      "Link health as rotated rubber stamps: green WORKING, red NOT WORKING, grey MISSING, each with its check date.",
+      "Back-cover tables at one type size; reversed ink plates head each section.",
+      "Square corners and black rules everywhere; depth is never simulated.",
+      "One primary action per row: the Download button, alone in its cell."
+    ],
+    "rules": [
+      {
+        "name": "The One Stock Rule",
+        "body": "A school's pages, spine and search swatch all use that school's single stock. Never mix two stocks on one surface, and never tint, fade or gradient a stock.",
+        "section": "colors"
+      },
+      {
+        "name": "The Stamp Ink Rule",
+        "body": "Green, red and grey mean link status and nothing else. Don't borrow them for decoration, links or emphasis.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Table Size Rule",
+        "body": "Rows in a table share one size. Rank inside a table comes from weight, capitals, Anton for codes and sessions, and reversal, never from a bigger font.",
+        "section": "typography"
+      },
+      {
+        "name": "The Capitals-Only Display Rule",
+        "body": "Anton is subset to uppercase and digits; it is always set uppercase. Lowercase or long sentences belong to the system stack.",
+        "section": "typography"
+      },
+      {
+        "name": "The Printed Board Rule",
+        "body": "Surfaces are printed, not lifted. The only `box-shadow` in the system is the inset 2px ring that thickens the search field's border on focus.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do give every school surface its single flat stock and let the build pick white or ink text by contrast.",
+      "Do set codes, sessions, plates and stamps in Anton, uppercase; keep sentences in the system stack.",
+      "Do show link status with a stamp carrying its check date, and keep broken and missing items listed.",
+      "Do keep one size per table and rank with weight, capitals and reversal.",
+      "Do use 3px rules for frames, 2px for sections and chips, 1px between rows.",
+      "Do keep touch targets at 44px minimum and the Download button alone in its cell."
+    ],
+    "donts": [
+      "Don't use gradients, drop shadows, blur or rounded corners on any surface.",
+      "Don't use stamp green, red or grey for anything except link status.",
+      "Don't build card grids or a blue portal header; lists are ruled rows and spines.",
+      "Don't add a second filled button to a row; secondary actions are text links.",
+      "Don't reverse a chip that isn't a link.",
+      "Don't change cover stocks in dark mode; only the back cover inverts."
+    ]
+  }
+}

@@ -1,0 +1,286 @@
+{
+ "110002": {
+  "lat": 28.6350835,
+  "lon": 77.2376501,
+  "label": "110002, City & Sadar, Delhi, Old Delhi, Delhi, India"
+ },
+ "110025": {
+  "lat": 28.5560321,
+  "lon": 77.2850078,
+  "label": "110025, Central, Delhi, South East Delhi, Delhi, India"
+ },
+ "132001": {
+  "lat": 29.6903798,
+  "lon": 76.9967085,
+  "label": "132001, Karnal, Haryana, India"
+ },
+ "134204": {
+  "lat": 30.5675622,
+  "lon": 77.0085978,
+  "label": "134204, Raipur Rani, Panchkula, Haryana, India"
+ },
+ "141401": {
+  "lat": 30.7018432,
+  "lon": 76.2213695,
+  "label": "141401, Khanna Tahsil, Ludhiana, Punjab, India"
+ },
+ "171009": {
+  "lat": 31.0808333,
+  "lon": 77.1785011,
+  "label": "171009, Shimla (urban), Shimla, Himachal Pradesh, India"
+ },
+ "181123": {
+  "none": true
+ },
+ "190003": {
+  "lat": 34.0985056,
+  "lon": 74.8214393,
+  "label": "190003, Srinagar, Jammu and Kashmir, India"
+ },
+ "201306": {
+  "lat": 28.5013258,
+  "lon": 77.4765069,
+  "label": "201306, Gautam Buddha Nagar, Uttar Pradesh, India"
+ },
+ "202001": {
+  "lat": 27.8919083,
+  "lon": 78.0815055,
+  "label": "202001, Koil, Aligarh, Uttar Pradesh, India"
+ },
+ "221005": {
+  "lat": 25.273439,
+  "lon": 82.9900381,
+  "label": "221005, Sadar, Varanasi, Uttar Pradesh, India"
+ },
+ "248008": {
+  "lat": 30.277753,
+  "lon": 78.1476545,
+  "label": "248008, Dehradun, Uttarakhand, India"
+ },
+ "302020": {
+  "lat": 26.8585311,
+  "lon": 75.7610401,
+  "label": "302020, Jaipur Municipal Corporation, Jaipur Tehsil, Jaipur, Rajasthan, India"
+ },
+ "342030": {
+  "lat": 26.4712322,
+  "lon": 73.1210902,
+  "label": "342030, Jodhpur Tehsil, Jodhpur, Rajasthan, India"
+ },
+ "360005": {
+  "lat": 22.2813788,
+  "lon": 70.7610278,
+  "label": "360005, Rajkot West Taluka, Rajkot, Gujarat, India"
+ },
+ "382481": {
+  "lat": 23.0812994,
+  "lon": 72.5601908,
+  "label": "382481, SabarmatiTaluka, Ahmedabad, Gujarat, India"
+ },
+ "403521": {
+  "lat": 15.5284526,
+  "lon": 73.8279233,
+  "label": "403521, Bardez, North Goa, Goa, India"
+ },
+ "410206": {
+  "lat": 18.9941434,
+  "lon": 73.1145137,
+  "label": "410206, Panvel, Panvel Subdistrict, Raigad, Maharashtra, India"
+ },
+ "411045": {
+  "lat": 18.5665162,
+  "lon": 73.7802518,
+  "label": "411045, Pune City Subdistrict, Pune, Maharashtra, India"
+ },
+ "440033": {
+  "lat": 21.1373895,
+  "lon": 79.0498951,
+  "label": "440033, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, India"
+ },
+ "482001": {
+  "lat": 23.1696565,
+  "lon": 79.9488977,
+  "label": "482001, Jabalpur, GorakhpurTahsil, Jabalpur, Madhya Pradesh, India"
+ },
+ "492014": {
+  "lat": 21.2666954,
+  "lon": 81.6683226,
+  "label": "492014, Raipur Tahsil, Raipur, Chhattisgarh, India"
+ },
+ "500001": {
+  "lat": 17.3972725,
+  "lon": 78.4727204,
+  "label": "500001, Ward 78 Gunfoundry, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Nampally mandal, Hyderabad, Telangana, India"
+ },
+ "520001": {
+  "lat": 16.523789,
+  "lon": 80.6193174,
+  "label": "520001, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, India"
+ },
+ "530017": {
+  "lat": 17.7372622,
+  "lon": 83.3329374,
+  "label": "530017, Visakhapatnam Urban Mandal, Visakhapatnam District, Andhra Pradesh, India"
+ },
+ "560099": {
+  "lat": 12.8215956,
+  "lon": 77.6890756,
+  "label": "560099, Bommasandra, Kittaganahalli, Anekal, Bengaluru Urban, Karnataka, India"
+ },
+ "600007": {
+  "lat": 12.7810784,
+  "lon": 80.055806,
+  "label": "600007, Chennai Metropolitan Area, Sriperumbudur, Kanchipuram, Tamil Nadu, India"
+ },
+ "625018": {
+  "lat": 9.9713924,
+  "lon": 78.0814347,
+  "label": "625018, Madurai North, Madurai, Tamil Nadu, India"
+ },
+ "673104": {
+  "lat": 11.6037424,
+  "lon": 75.6062578,
+  "label": "673104, Vadakara, Kozhikode, Kerala, India"
+ },
+ "682017": {
+  "lat": 9.9938281,
+  "lon": 76.2928561,
+  "label": "682017, Kanayannur, Ernakulam, Kerala, India"
+ },
+ "695008": {
+  "lat": 8.4752353,
+  "lon": 76.9323777,
+  "label": "695008, Thiruvananthapuram, Kerala, India"
+ },
+ "700091": {
+  "lat": 22.5776422,
+  "lon": 88.4296951,
+  "label": "700091, Bidhannagar, Greater Kolkata, Rajarhat, North 24 Parganas, West Bengal, India"
+ },
+ "734001": {
+  "lat": 26.7277734,
+  "lon": 88.4567129,
+  "label": "734001, Siliguri, Matigara block, Darjeeling, West Bengal, India"
+ },
+ "737102": {
+  "lat": 27.3202275,
+  "lon": 88.6326644,
+  "label": "737102, Gangtok subdivision, Gangtok, Sikkim, India"
+ },
+ "742235": {
+  "lat": 24.4297812,
+  "lon": 88.0302973,
+  "label": "742235, Raghunathganj - I, Murshidabad, West Bengal, India"
+ },
+ "744103": {
+  "lat": 11.6533977,
+  "lon": 92.6801111,
+  "label": "744103, Ferrargunj, South Andaman, Andaman and Nicobar Islands, India"
+ },
+ "759122": {
+  "lat": 20.8418446,
+  "lon": 85.0979004,
+  "label": "759122, Anugul, Angul, Odisha, India"
+ },
+ "781005": {
+  "lat": 26.1603797,
+  "lon": 91.7755763,
+  "label": "781005, Dispur, Kamrup Metropolitan, Assam, India"
+ },
+ "785015": {
+  "none": true
+ },
+ "793022": {
+  "lat": 25.6354164,
+  "lon": 91.9144836,
+  "label": "793022, Mawlai, East Khasi Hills, Meghalaya, India"
+ },
+ "795004": {
+  "lat": 24.8075917,
+  "lon": 93.9240166,
+  "label": "795004, Lamphelpat, Imphal West, Manipur, India"
+ },
+ "796014": {
+  "lat": 23.8030792,
+  "lon": 92.7412015,
+  "label": "796014, Tlangnuam, Aizawl, Mizoram, India"
+ },
+ "797001": {
+  "lat": 25.6706866,
+  "lon": 94.1031114,
+  "label": "797001, Kohima Sadar, Kohima, Nagaland, India"
+ },
+ "799004": {
+  "lat": 23.82005,
+  "lon": 91.2922871,
+  "label": "799004, Dukli, Sadar, West Tripura, Tripura, India"
+ },
+ "800001": {
+  "lat": 25.6092946,
+  "lon": 85.1505715,
+  "label": "800001, Patna, Patna Rural, Patna, Bihar, India"
+ },
+ "814142": {
+  "lat": 24.5241664,
+  "lon": 86.6400516,
+  "label": "814142, Deoghar, Jharkhand, India"
+ },
+ "834002": {
+  "lat": 23.3391852,
+  "lon": 85.3138549,
+  "label": "834002, Namkum, Ranchi, Jharkhand, India"
+ },
+ "846004": {
+  "lat": 26.1510482,
+  "lon": 85.9062171,
+  "label": "846004, Darbhanga, Bihar, India"
+ },
+ "852201": {
+  "lat": 25.8676391,
+  "lon": 86.5787483,
+  "label": "852201, Kahara, Saharsa, Bihar, India"
+ },
+ "q:Vepery, Chennai": {
+  "lat": 13.0842952,
+  "lon": 80.2622738,
+  "label": "Vepery, Zone 5 Royapuram, Chennai, Chennai Metropolitan Area, Chennai District, Tamil Nadu, 600007, India"
+ },
+ "q:Naraina Vihar, New Delhi": {
+  "lat": 28.624833,
+  "lon": 77.143484,
+  "label": "CGHS Dispensary Naraina Vihar, OP Bharti Marg, Naraina Vihar, Naraina, Karol Bagh, Delhi, New Delhi, Delhi, 110028, India"
+ },
+ "q:Vivek Vihar, Itanagar": {
+  "lat": 27.0849214,
+  "lon": 93.6046403,
+  "label": "Vivek vihar, NH415, Doni Colony, Itanagar EAC, Papum Pare, Arunachal Pradesh, 791111, India"
+ },
+ "q:Bantalab, Jammu": {
+  "lat": 32.7114645,
+  "lon": 74.8706748,
+  "label": "Line: Bantalab - Bari Brhmana Railway Station (23 km), Jammu, Jammu district, Jammu and Kashmir, 180006, India"
+ },
+ "q:Baligaon, Jorhat, Assam": {
+  "none": true
+ },
+ "q:Koraput, Odisha": {
+  "lat": 18.7232023,
+  "lon": 82.6100596,
+  "label": "Koraput, Odisha, India"
+ },
+ "q:Telibagh, Lucknow": {
+  "lat": 26.7819742,
+  "lon": 80.9360668,
+  "label": "Dr Ram Manohar Lohiya, Parikalp Bhawan, Telibagh, Ring Road, Lucknow, Uttar Pradesh, 226025, India"
+ },
+ "q:Angul, Odisha": {
+  "lat": 21.102538,
+  "lon": 84.9536825,
+  "label": "Angul, Odisha, India"
+ },
+ "q:Jorhat, Assam": {
+  "lat": 26.7577925,
+  "lon": 94.2079645,
+  "label": "Jorhat, Jorhat East, Jorhat, Assam, 785001, India"
+ }
+}
