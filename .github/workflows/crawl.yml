@@ -3,7 +3,7 @@
 name: eGyanKosh crawl
 on:
   schedule:
-    - cron: '17 */3 * * *'
+    - cron: '17 * * * *'     # a run still going makes the next one wait its turn
   workflow_dispatch:
 
 permissions:
