@@ -23,12 +23,14 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: '22' }
+      - run: date +%s > /tmp/start
       - name: Anything left to do, and is eGyanKosh up?
         id: go
         run: |
           left=$(zcat data/materials.json.gz 2>/dev/null | head -c 200 | grep -c '"partial":true' || true)
           echo "unfinished=$left" | tee -a "$GITHUB_STEP_SUMMARY"
           [ "$left" = 1 ] || exit 0
+          echo "left=1" >> "$GITHUB_OUTPUT"
           # eGyanKosh's name servers come and go while the site itself is up. Wait for an answer, then remember the address
           # (HTTPS still checks the certificate, so a wrong address cannot pass for eGyanKosh).
           gh release download crawl-state -p ip.txt 2>/dev/null || true
@@ -64,3 +66,8 @@ jobs:
           git commit -m "Study material: $(tail -2 crawl.log | head -1 | cut -c1-150)"
           git pull --rebase && git push
           gh workflow run weekly-check.yml   # rebuild and deploy the site
+      - name: Start the next piece
+        if: steps.go.outputs.left
+        run: |
+          # GitHub's schedule often skips runs. A run that ended quickly is left to the schedule, so a fault cannot loop.
+          [ $(( $(date +%s) - $(cat /tmp/start) )) -lt 1200 ] || gh workflow run crawl.yml
