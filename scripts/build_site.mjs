@@ -464,11 +464,11 @@ const examCourses = cat_.filter(c => !isProject(c) || c.papers.length);
 const withP = cat_.filter(c => c.papers.some(p => p.ok)).length, withM = cat_.filter(c => c.mats.some(m => m.files.some(f => f.ok))).length;
 const allP = [...courses.values()].flatMap(c => c.papers), allF = [...courses.values()].flatMap(c => c.mats.flatMap(m => m.files));
 const sess = {}; for (const p of papersRaw) { const s = (sess[p.session] ||= { key: p.key, n: 0, ok: 0 }); s.n++; if (live(p.url, p.verified).ok) s.ok++; }
-const lastCheck = [...allP, ...allF].map(x => x.at).filter(Boolean).sort().pop();
+const lastCheck = allP.map(x => x.at).filter(Boolean).sort().pop();
 const nf = n => n.toLocaleString('en-IN');
 const stats = { built: new Date().toISOString(), lastCheck: day(lastCheck), lastCheckShort: dshort(lastCheck), catalogCourses: nf(cat_.length), withPaper: nf(withP), withMaterial: nf(withM), papers: nf(papersRaw.length), papersOk: nf(papersRaw.filter(p => live(p.url, p.verified).ok).length), /* unique links: a combined paper counts once */ matFiles: nf(allF.length), matOk: nf(allF.filter(f => f.ok).length), programmes: nf(progs.length), schools: schools.length, centres: rcData.centres.length };
 write('site/coverage.html', page({ path: 'coverage.html', title: 'Coverage and link health | IGNOU Study Finder', desc: 'How many IGNOU courses have a working question paper and study material, and how many of IGNOU\'s links are broken.', root: '', body: `<div class="sheet wrap"><h1 class="ask">What works, what's missing</h1>
-<div class="ledger"><span class="big">Checked ${esc(stats.lastCheckShort)}</span><p>Every link below was opened on that date. A file counts as working only if it really starts as a PDF (or ZIP/RAR). Checks repeat every week.</p></div>
+<div class="ledger"><span class="big">Checked ${esc(stats.lastCheckShort)}</span><p>Question papers were last checked on that date; study material is checked as it is found, and each file shows its own date. A file counts as working only if it really starts as a PDF (or ZIP/RAR). Checks repeat every week.</p></div>
 <table class="rows stat"><tbody>
 <tr><td class="what">Courses in IGNOU's catalogue</td><td class="num">${stats.catalogCourses}</td></tr>
 <tr><td class="what">…with at least one working question paper <small>${nf(cat_.length - examCourses.length)} project, dissertation or practical courses have no paper by design and are left out of this share</small></td><td class="num">${stats.withPaper} <span class="mute">(${Math.round(100 * withP / examCourses.length)}% of ${nf(examCourses.length)})</span></td></tr>
