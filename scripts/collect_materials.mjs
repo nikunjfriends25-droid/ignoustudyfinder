@@ -7,6 +7,7 @@
 import './_setup.mjs';
 import fs from 'node:fs';
 import zlib from 'node:zlib';
+import { check } from './_check.mjs'; // reads only the start of a file; eGyanKosh ignores Range and would send all of it
 const BASE = 'https://egyankosh.ac.in';
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36';
 const args = process.argv.slice(2);
@@ -110,30 +111,20 @@ async function crawl() {
   save();
 }
 
-async function check(url) {
-  for (let i = 1; i <= 3; i++) {
-    try {
-      const r = await fetch(url, { headers: { 'User-Agent': UA, Range: 'bytes=0-1023' }, signal: AbortSignal.timeout(45000) });
-      if (r.status === 404 || r.status === 410) return { ok: false, why: 'HTTP ' + r.status };
-      if (r.status !== 200 && r.status !== 206) throw new Error('HTTP ' + r.status);
-      const b = Buffer.from(await r.arrayBuffer());
-      if (!b.length) return { ok: false, why: 'empty' };
-      const head = b.subarray(0, 5).toString('latin1');
-      const ext = url.split('.').pop().toLowerCase();
-      const ok = ext === 'pdf' ? head === '%PDF-' : ext === 'zip' ? head.startsWith('PK') : ext === 'rar' ? head.startsWith('Rar!') : !/^\s*<(!doctype|html)/i.test(b.toString('latin1', 0, 64));
-      return ok ? { ok: true, size: +(r.headers.get('content-range') || '').split('/')[1] || +r.headers.get('content-length') || null } : { ok: false, why: 'not-a-' + ext };
-    } catch (e) { if (await siteGone(e)) { i--; continue; } if (i === 3) return { ok: false, why: String(e).slice(0, 60) }; await sleep(2000 * i); }
-  }
-}
+// The server did not answer, which says nothing about the file: shown as not checked yet, and tried again next run.
+const HICCUP = /unreachable|error|HTTP (403|429|5)/i;
 
 async function verify() {
   const all = Object.values(st.items).flatMap(i => i.files.map(f => f.url));
-  const todo = all.filter(u => !st.links[u] || /error|HTTP (403|429|5)/i.test(st.links[u].why || '')); // a server hiccup is checked again
+  const todo = all.filter(u => !st.links[u] || HICCUP.test(st.links[u].why || ''));
   console.log(`Verifying ${todo.length} of ${all.length} file links...`);
   let i = 0, n = 0, last = Date.now();
   await Promise.all(Array.from({ length: CONC + 2 }, async () => {
     while (i < todo.length) {
-      const u = todo[i++]; st.links[u] = { ...(await check(u)), at: new Date().toISOString() }; await sleep(100);
+      const u = todo[i++]; let c = await check(u);
+      while (/EAI_AGAIN|ENOTFOUND/.test(c.why) && await siteGone({ cause: { code: c.why } })) c = await check(u);
+      if (!/unreachable/.test(c.why)) failed = gone = 0; else if (++failed >= 40 && MINUTES) finish('40 files in a row did not answer');
+      st.links[u] = { ...c, at: new Date().toISOString() }; await sleep(100);
       if (++n % 50 === 0) console.log(`verified ${n}/${todo.length}`);
       if (Date.now() - last > 15000) { save(); last = Date.now(); }
     }
@@ -144,7 +135,7 @@ async function verify() {
 const SNAP = args.includes('--snapshot');
 // Writes what is known so far. partial: true until every page is read and every file checked.
 function write(partial) {
-  const items = Object.values(st.items).map(({ path, ...it }) => ({ ...it, paths: (st.paths || {})[it.handle] || [path], files: it.files.map(f => ({ ...f, ...(st.links[f.url] || { ok: null }) })) }));
+  const items = Object.values(st.items).map(({ path, ...it }) => ({ ...it, paths: (st.paths || {})[it.handle] || [path], files: it.files.map(f => ({ ...f, ...(st.links[f.url] && !HICCUP.test(st.links[f.url].why || '') ? st.links[f.url] : { ok: null }) })) }));
   const files = items.flatMap(i => i.files), good = files.filter(f => f.ok).length;
   const json = JSON.stringify({ generated: new Date().toISOString(), partial, items, listed: st.listed || {}, errors: st.errors });
   fs.writeFileSync(OUT, OUT.endsWith('.gz') ? zlib.gzipSync(json, { level: 9 }) : json);

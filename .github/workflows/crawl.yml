@@ -5,6 +5,8 @@ on:
   schedule:
     - cron: '17 * * * *'     # a run still going makes the next one wait its turn
   workflow_dispatch:
+    inputs:
+      minutes: { description: 'Stop after this many minutes', default: '160' }
 
 permissions:
   contents: write
@@ -52,7 +54,7 @@ jobs:
         run: |
           gh release download crawl-state -p materials_state.json.gz -D data
           gunzip data/materials_state.json.gz
-          node scripts/collect_materials.mjs --conc=3 --delay=300 --minutes=160 | tee crawl.log
+          node scripts/collect_materials.mjs --conc=3 --delay=300 --minutes=${{ inputs.minutes || 160 }} | tee crawl.log
           tail -3 crawl.log >> "$GITHUB_STEP_SUMMARY"
           gzip -k data/materials_state.json
           gh release upload crawl-state data/materials_state.json.gz --clobber
