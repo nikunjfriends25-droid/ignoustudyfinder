@@ -2,9 +2,9 @@
 //  - a programme (code or name; suggestions from IGNOU's admission portal) shortlists the regional centres where it is
 //    offered, each with the study centres for that programme (adm/<CODE>.json, loaded only when picked);
 //  - anything else matches a centre's name, state, city or address.
-// window.RC rows: [name, lat, lon, state, address, email, site]
+// window.RC rows: [name, lat, lon, state, address, email, site]; window.OSC (overseas study centres): [id, place, lat, lon, address, email]
 const box = document.getElementById('prog'), count = document.getElementById('count'), sugg = document.getElementById('sugg');
-const items = [...document.querySelectorAll('#list li')];
+const items = [...document.querySelectorAll('.rcs > li')];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const rcKey = t => String(t).toUpperCase().replace(/[^A-Z0-9]/g, '').replace('AIZWAL', 'AIZAWL').replace('VISHAKHAPATNAM', 'VISAKHAPATNAM').replace(/^DELHI(\d).*/, 'DELHI$1').replace(/^KOLKATTA$/, 'KOLKATA');
 const slug = s => String(s).replace(/[<>:"/\\|?*\s]+/g, '_');
@@ -15,10 +15,17 @@ if (window.L) {
   pins = window.RC.map(([name, lat, lon, state, addr, email, site]) => {
     const m = L.marker([lat, lon], { icon: L.divIcon({ className: 'pin', iconSize: [14, 14] }), title: 'RC ' + name, keyboard: true })
       .bindPopup(`<b>${esc(name)}</b>${esc(addr)}<br>${email ? `<a href="mailto:${esc(email)}">${esc(email)}</a><br>` : ''}<a href="${esc(site)}" target="_blank" rel="noopener">RC website</a>`).addTo(map);
-    return { m, k: rcKey(name), text: (name + ' ' + state + ' ' + addr).toLowerCase() };
+    return { m, k: rcKey(name), cls: 'pin', text: (name + ' ' + state + ' ' + addr).toLowerCase() };
   });
+  for (const [id, place, lat, lon, addr, email] of window.OSC || []) {
+    const m = L.marker([lat, lon], { icon: L.divIcon({ className: 'pin os', iconSize: [14, 14] }), title: 'Overseas study centre ' + place, keyboard: true })
+      .bindPopup(`<b>${esc(place)}</b>Overseas study centre ${esc(id)}<br>${esc(addr)}${email ? `<br><a href="mailto:${esc(email)}">${esc(email)}</a>` : ''}`).addTo(map);
+    pins.push({ m, k: id, cls: 'pin os', text: (place + ' ' + addr).toLowerCase() });
+  }
+  // India's outline and state lines (Survey of India via india-geodata), drawn under the pins
+  fetch('india.geojson').then(r => r.json()).then(g => L.geoJSON(g, { interactive: false, style: f => ({ className: f.properties.kind === 'country' ? 'in-c' : 'in-s' }), attribution: 'Boundaries: Survey of India via <a href="https://github.com/yashveeeeeeer/india-geodata" target="_blank" rel="noopener">india-geodata</a>' }).addTo(map)).catch(() => {});
 }
-const setPin = (p, on) => { p.m.setIcon(L.divIcon({ className: on ? 'pin' : 'pin dim', iconSize: on ? [14, 14] : [9, 9] })); p.m.setZIndexOffset(on ? 1000 : 0); };
+const setPin = (p, on) => { p.m.setIcon(L.divIcon({ className: on ? p.cls : p.cls + ' dim', iconSize: on ? [14, 14] : [9, 9] })); p.m.setZIndexOffset(on ? 1000 : 0); };
 let progIndex = null, loadingIdx = null;
 const loadIndex = () => loadingIdx ||= fetch('adm/index.json').then(r => r.json()).then(d => { progIndex = d; }).catch(() => { loadingIdx = null; });
 const clearLists = () => document.querySelectorAll('#list .lscs').forEach(e => e.remove());

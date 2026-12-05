@@ -1,0 +1,381 @@
+{
+ "source": "https://www.ignou.ac.in/viewFile/id/osc/Current-Operational-OSCs-updated-on-31-08-2026.pdf",
+ "page": "https://www.ignou.ac.in/pages/180",
+ "retrieved_at": "2026-12-05",
+ "updated_on": "31.08.2026",
+ "programmes_pdf": "https://www.ignou.ac.in/viewFile/id/programmes/Programme-on-offer-(OSCs_JUL2026_152).pdf",
+ "fee_pdf": "https://www.ignou.ac.in/viewFile/id/programmes/Programme-Fee-(OSC_JULY26_152).pdf",
+ "centres": [
+  {
+   "id": "ID5102",
+   "place": "Abu Dhabi, U.A.E.",
+   "lines": [
+    "Wisdom Educational Consultant, Najida Street, PO Box 71296, Abu Dhabi, UAE",
+    "Tel : +971-26214474; Fax: +971-26214484",
+    "E-mail abudhabi@wisdom.ae",
+    "Contact : Mr. Ahmed Rafi B. Ferry, Director"
+   ],
+   "existing_only": false,
+   "programmes": "",
+   "lat": 24.4539,
+   "lon": 54.3773,
+   "placed_at": "Abu Dhabi"
+  },
+  {
+   "id": "ID5104",
+   "place": "Sharjah, U.A.E.",
+   "lines": [
+    "Al Hikma Education Institution #408, Al Mubarak Centre Al NAbba, Sharjah, UAE.",
+    "Email id: alhikma@wisdom.ae",
+    "Mobile:+971 504774223/+971 557162508",
+    "Contact Person: Mr. Ahmed Rafi B. Ferry, Director"
+   ],
+   "existing_only": false,
+   "programmes": "",
+   "lat": 25.36,
+   "lon": 55.39,
+   "placed_at": "Al Nabba, Sharjah"
+  },
+  {
+   "id": "ID5509",
+   "place": "Sharjah, U.A.E.",
+   "lines": [
+    "Emirates Professional Training Institute Noor Al Sham Optical (Old Building)/ Nabba Ladies Gym Building, Floor 2, Al Zahra’a St-near Clock tower R/A, Al Nabba- Al Sharq, Sharjah, UAE.",
+    "Landline number :+971-6-5796996",
+    "Mobile: +971-50-8716645 / +971-56-2855090",
+    "whatsapp numbers : +971508716645 / +971-56-2855090",
+    "E-mail: eptime@gmail.com",
+    "Contact Person: Mr. Prabhakar Avula"
+   ],
+   "existing_only": false,
+   "programmes": "",
+   "lat": 25.357,
+   "lon": 55.396,
+   "placed_at": "Al Nabba, Sharjah"
+  },
+  {
+   "id": "ID5706",
+   "place": "Kuwait",
+   "lines": [
+    "Kuwait Educational Centre Al Dhahak Bin Qays Street, Block-10, Building-369, Floor-1, Salmiya, Kuwait",
+    "Tel: +965 99567867, 99478644",
+    "E-mail: almartin58@gmail.com,",
+    "Contact Person: Mr. L. Alloysius Martin, Managing Director"
+   ],
+   "existing_only": false,
+   "programmes": "",
+   "lat": 29.3339,
+   "lon": 48.0761,
+   "placed_at": "Salmiya"
+  },
+  {
+   "id": "ID5905",
+   "place": "Oman",
+   "lines": [
+    "Glory Institute c/o Silver Jubilee International LLC Building no. 2033, Flat no. 2, way no. 2524 P.O.BOX- 369, PC.-112 Area- Muttrah Al Kabir Near Annapurna Resturant/Pizza Muscat, MBD area, Ruwi Oman",
+    "Tel: +968 24817612",
+    "E-mail : iahemct@omantel.net.om",
+    "Contact Person: Dr. Zulfikar Ali, Coordinator.",
+    "Mobile no. 00968- 99574260"
+   ],
+   "existing_only": false,
+   "programmes": "",
+   "lat": 23.615,
+   "lon": 58.565,
+   "placed_at": "Muttrah, Muscat"
+  },
+  {
+   "id": "ID5906",
+   "place": "Oman",
+   "lines": [
+    "Bridge Academy, Office 401, First Floor, Muscat International Centre, Ruwi, Muscat",
+    "Phone : +968 24857644/ 98081766/ 96077933",
+    "E-mail:Info@bridgeacademyoman.com",
+    "Contact Person: Ms. Rajrupa Majumdar, Director"
+   ],
+   "existing_only": false,
+   "programmes": "",
+   "lat": 23.599,
+   "lon": 58.545,
+   "placed_at": "Ruwi, Muscat"
+  },
+  {
+   "id": "ID5907",
+   "place": "Oman",
+   "lines": [
+    "Polyglot Institute Polyglot Institute, wattayah PB No.221, Postal code 112 Ruwi, Muscat, Sultanate of Oman",
+    "+968 95710418 /99669434",
+    "E-mail: rajat.g@pi.om",
+    "Contact Person: Dr. Rajat Ghosh, Coordinator"
+   ],
+   "existing_only": false,
+   "programmes": "",
+   "lat": 23.602,
+   "lon": 58.53,
+   "placed_at": "Wattayah, Muscat"
+  },
+  {
+   "id": "ID6001",
+   "place": "Bahrain",
+   "lines": [
+    "Indian Academy W.L.L. P.O. BOX : 10584 MANAMA, BAHRAIN",
+    "Tel : +973-17822103/39888092/ 39228738 ,",
+    "Fax: +973- 17822104",
+    "Email : elam63@gmail.com",
+    "Contact Person : Mr. S. Elamurugu, Chairman"
+   ],
+   "existing_only": false,
+   "programmes": "",
+   "lat": 26.2285,
+   "lon": 50.586,
+   "placed_at": "Manama"
+  },
+  {
+   "id": "ID6002",
+   "place": "Bahrain",
+   "lines": [
+    "UniGrad Education Centre W.L.L. Building 80, Road 2802, Block 328 Al Suqayyah, Manama, Kingdom of Bahrain",
+    "Tel : +973 32332746",
+    "Email : sam@unigrad.net cmd@unigrad.net universityadmin@ugecbahrain.com",
+    "Contact: Jayaprakash Narayana Menon, Chairman & Managing Director"
+   ],
+   "existing_only": false,
+   "programmes": "",
+   "lat": 26.217,
+   "lon": 50.57,
+   "placed_at": "Al Suqayyah, Manama"
+  },
+  {
+   "id": "ID6101",
+   "place": "Jeddah Saudi Arabia",
+   "lines": [
+    "Educational Consulting & Guidance Services Al Enjaz Commercial Center 2nd floor, Office no. 8, Building no.: 5203 At Tadamun Al Arabi Street, Mishrifah District Postal Code: 23336, Jeddah, Saudi Arabia",
+    "Mobile: +966551125525",
+    "Email: info@ecgservices.net",
+    "Contact Person : Mr. Riaz Mulla"
+   ],
+   "existing_only": false,
+   "programmes": "",
+   "lat": 21.53,
+   "lon": 39.205,
+   "placed_at": "Mishrifah, Jeddah"
+  },
+  {
+   "id": "ID6102",
+   "place": "Riyadh, Saudi Arabia",
+   "lines": [
+    "Educational Consulting and Guidance Services Oruba Street, Olaya, Riyadh, Saudi Arabia",
+    "Mobile +966 53 090 3511",
+    "+966 55 302 4304",
+    "E-mail: info@ecgservices.net shahnaz@ecgservices.net",
+    "Website: www.ecgservices.net",
+    "Contact Person : Mr. Riaz Mulla"
+   ],
+   "existing_only": false,
+   "programmes": "",
+   "lat": 24.695,
+   "lon": 46.685,
+   "placed_at": "Olaya, Riyadh"
+  },
+  {
+   "id": "ID8105",
+   "place": "Ethiopia",
+   "lines": [
+    "St. Mary’s University PO Box 18490, Addis Ababa, Ethiopia",
+    "Tel: +251-1-553 79 94; 553 79 96",
+    "Fax: +251-1-553 80 00",
+    "E-mail: smucignou@gmail.com. Contact Person: Mr. Mekonnen Tadesse, Director, IGNOU Coordination Office."
+   ],
+   "existing_only": false,
+   "programmes": "",
+   "lat": 9.03,
+   "lon": 38.74,
+   "placed_at": "Addis Ababa"
+  },
+  {
+   "id": "ID9202",
+   "place": "Kyrgyzstan",
+   "lines": [
+    "Central Asian Indian Institute Of Distance Education (CAIIDE), International University Of Kyrgyzstan, Prospect Chul 255, Bishkek City, Kyrgyz Republic, Kyrgyzstan",
+    "Ph: +996-312 613946 (Office),",
+    "+996 777-672175",
+    "E-mail: kelkamilya@gmail.com;",
+    "Contact Person : Ms. Kamilia Kelgenbaeva, Assistant Professor"
+   ],
+   "existing_only": false,
+   "programmes": "",
+   "lat": 42.8746,
+   "lon": 74.5698,
+   "placed_at": "Bishkek"
+  },
+  {
+   "id": "ID9301",
+   "place": "Singapore",
+   "lines": [
+    "Open Minds International 1, Rochor Canal Road # 05-11, Sim Lim Square, Singapore – 188 504",
+    "Tel: + 65 63364600 ; Fax: + 65 63339576",
+    "Email: admin@openminds.com.sg",
+    "Contact Person : Mr. Vinod Wadhwa, Managing Director"
+   ],
+   "existing_only": false,
+   "programmes": "",
+   "lat": 1.303,
+   "lon": 103.853,
+   "placed_at": "Sim Lim Square, Singapore"
+  },
+  {
+   "id": "ID9308",
+   "place": "Singapore",
+   "lines": [
+    "CLASCMA International Education & Research Centre of PMC Academy PTE Ltd. 101, Kitchaner Road, 03-14 Jalan Besar Plaza, Singapore – 208 511",
+    "Tel:+65 63399703 Fax:+65 63399742,",
+    "Email : ssraju1952@gmail.com",
+    "Contact Person :Prof. Dr. Selvaraju Subramanian, Director & Principal"
+   ],
+   "existing_only": false,
+   "programmes": "",
+   "lat": 1.307,
+   "lon": 103.857,
+   "placed_at": "Jalan Besar, Singapore"
+  },
+  {
+   "id": "ID9401",
+   "place": "Kenya",
+   "lines": [
+    "Centre for Open and Distance Education College of Human Resource Management, Hazina Trade Centre, 13th Floor, Moktar Daddah Street, P.O. BOX 43364-00100, Nairobi, Kenya",
+    "Tel: +254 – 721 177456, Cell +254 – 722 294585",
+    "Email: centre.code@gmail.com",
+    "Contact Person: Mr. Leonard Musomba, Coordinator"
+   ],
+   "existing_only": false,
+   "programmes": "",
+   "lat": -1.285,
+   "lon": 36.824,
+   "placed_at": "Nairobi centre"
+  },
+  {
+   "id": "ID9602",
+   "place": "Nepal",
+   "lines": [
+    "International Centre for Academics P. Ltd. Sinamangal, Kathmandu Metropolitan City, Ward No. 9, Kathmandu District , Nepal",
+    "Phone No. 01- 4479685/ 4483902/ 4478471/ 4491485",
+    "Mobile No. 9818505224",
+    "E-mail: ica@ica.edu.np",
+    "Contact Person: Mr. Biswajit Mukherjee, Coordinator"
+   ],
+   "existing_only": false,
+   "programmes": "",
+   "lat": 27.698,
+   "lon": 85.348,
+   "placed_at": "Sinamangal, Kathmandu"
+  },
+  {
+   "id": "ID9604",
+   "place": "Nepal",
+   "lines": [
+    "Nepal Information Technology Pvt. Ltd Shankar Sadan, DAV Complex, Dhobighat, Jawalakhel, Lalitpur PO Box: 21928, Kathmandu, Nepal",
+    "Tel: +977-1-5553761",
+    "Hotline: +977-9851177556",
+    "Fax: +977-1-4273987",
+    "E-mail :ignounepal@gmail.com",
+    "Contact Person: Mr. Shashi Bhushan Chaturwedi, Coordinator",
+    "Mobile no. +977 985-1174259"
+   ],
+   "existing_only": false,
+   "programmes": "",
+   "lat": 27.673,
+   "lon": 85.313,
+   "placed_at": "Jawalakhel, Lalitpur"
+  },
+  {
+   "id": "ID9702",
+   "place": "Sri Lanka",
+   "lines": [
+    "Regent International Institute of Higher Studies No. 5, Mudungoda, Miriswatta Gampaha, Sri Lanka",
+    "Tele : +94-33-4670388/2224559, 777554694",
+    "FAX : +94-33-4670388",
+    "Email: exec.rihs@regentinstitute.com",
+    "Contact Person : Mr. K.R.Dinesh Priyadarshana"
+   ],
+   "existing_only": false,
+   "programmes": "",
+   "lat": 7.0917,
+   "lon": 79.999,
+   "placed_at": "Gampaha"
+  },
+  {
+   "id": "ID9710",
+   "place": "Afghanistan",
+   "lines": [
+    "Bakhtar University Kart-e Char, PO Box 15000, Kabul, Afghanistan Ph: +93(0)700295370,",
+    "E-mail: 9710@bakhtar.edu.af",
+    "Contact Person : Mr. Hasibullah “Begzada”"
+   ],
+   "existing_only": false,
+   "programmes": "",
+   "lat": 34.518,
+   "lon": 69.15,
+   "placed_at": "Kart-e Char, Kabul"
+  },
+  {
+   "id": "ID4001",
+   "place": "Guyana",
+   "lines": [
+    "Guyana online Academy of Learning (GOAL) 26, Brickdam, Georgetown,Guyana",
+    "Tel: +592-643-4756 , +1-868-777-7233",
+    "E-mail: jacob.opadeyi@gmail.com ignou@goal.edu.gy",
+    "Contact Person: Dr. Jacob Opadeyi Interim Director"
+   ],
+   "existing_only": false,
+   "programmes": "",
+   "lat": 6.8013,
+   "lon": -58.1551,
+   "placed_at": "Georgetown"
+  },
+  {
+   "id": "ID5600",
+   "place": "Ras-Al-Khaimah, U.A.E.",
+   "lines": [
+    "Emirates MCC University Post Box No. 86060, Amenity Centre, G-03, Tower-I, Al Hamra, Ras Al Khaima, UAE",
+    "Ph: +971-7 2432760, Mob: +971-55-9982619",
+    "e-mail : tissant@gmail.com, tissan@vsnl.net",
+    "Mr. Tissan J. Thachankary Chairman"
+   ],
+   "existing_only": true,
+   "programmes": "BHM, MHM, MBA, EMBAIHM(PART TIME)",
+   "lat": 25.69,
+   "lon": 55.78,
+   "placed_at": "Al Hamra, Ras Al Khaimah"
+  },
+  {
+   "id": "ID7202",
+   "place": "Mauritius",
+   "lines": [
+    "Open University of Mauritius Division of Distance Education, Reduit MAURITIUS",
+    "Tel: +230-4038200; Fax: +230-4672508",
+    "Email: academic-Affairs@open.ac.mu,",
+    "Contact Person: Mrs Suniti Nundoo-Ghoorah"
+   ],
+   "existing_only": true,
+   "programmes": "MBA, PGDHRM, PGDMM, PGDFM, PGDOM, MCOM, MADE, BCA, CDM,BAH, BAG, BCOMG, BTS, MEG, CIG ,CCP",
+   "lat": -20.235,
+   "lon": 57.496,
+   "placed_at": "Reduit"
+  },
+  {
+   "id": "ID8203",
+   "place": "Ivory Coast",
+   "lines": [
+    "Hautes Etudes Commerciales (HEC) 17 BP 84 Abidjan 17 Boulevard F. Mitterand Face Ecole De Gendarmerie, Cocody, Ivory Coast",
+    "Phone:- (225) – 22-48-48-12",
+    "Email: ignouabidjan@live.com, infos@hec.ci",
+    "Contact Person: Mr. Kone Laman ( CEO and Chairman)"
+   ],
+   "existing_only": true,
+   "programmes": "BCOMG, MBA, BCA",
+   "lat": 5.348,
+   "lon": -3.99,
+   "placed_at": "Cocody, Abidjan"
+  }
+ ]
+}

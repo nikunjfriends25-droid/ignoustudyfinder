@@ -24,7 +24,7 @@ const extTab = h => h.replace(/<a\b(?![^>]*\btarget=)([^>]*\bhref="(?:https?:)?\
 const write = (f, s) => { f = f.replace(/^site\//, OUT + '/'); if (typeof s === 'string' && f.endsWith('.html')) s = extTab(s); fs.mkdirSync(f.replace(/[\\/][^\\/]+$/, ''), { recursive: true }); fs.writeFileSync(f, s); };
 
 fs.rmSync(OUT, { recursive: true, force: true });
-for (const f of ['norm.js', 'search.js', 'centres.js', 'calendar.js', 'tour.js', 'archive.js', 'favicon.svg', 'og.png']) write('site/' + f, fs.readFileSync('site/' + f));
+for (const f of ['norm.js', 'search.js', 'centres.js', 'calendar.js', 'tour.js', 'archive.js', 'favicon.svg', 'og.png', 'india.geojson']) write('site/' + f, fs.readFileSync('site/' + f));
 fs.cpSync('site/fonts', OUT + '/fonts', { recursive: true }); fs.cpSync('site/vendor', OUT + '/vendor', { recursive: true });
 
 const changelog = rd('site/changelog.json'); // newest first; add a row with every meaningful update
@@ -380,17 +380,27 @@ const admCentresJson = Object.fromEntries([...admCentres].map(([code, m]) => [co
 // one small file per programme (loaded only when picked) + a tiny index of programme names
 for (const [code, m] of Object.entries(admCentresJson)) if (code) write(`site/adm/${slug(code)}.json`, JSON.stringify(m));
 write('site/adm/index.json', JSON.stringify({ retrieved_at: adm.retrieved_at, p: adm.programmes.filter(p => p.code).map(p => [p.code, p.name]) }));
+// overseas study centres (collect_osc.mjs, from IGNOU's list on pages/180)
+const osc = fs.existsSync('data/geo/overseas_centres.json') ? rd('data/geo/overseas_centres.json') : { centres: [] };
+const EMAIL = /[\w.+-]+@[\w-]+(\.[\w-]+)+/g;
+const oscLi = c => `<li data-k="${esc(c.id)}" data-os><h3>${esc(c.place)}</h3><p class="acc">Overseas study centre ${esc(c.id)}${c.placed_at ? ` · ${esc(c.placed_at)}` : ''}</p>
+<p>${esc(c.lines[0] || '')}</p><p>${c.lines.slice(1).map(l => esc(l).replace(EMAIL, m => `<a href="mailto:${m}">${m}</a>`)).join('<br>')}</p>${c.existing_only ? `<p class="mute">For existing students only. Programmes: ${esc(c.programmes)}</p>` : ''}</li>`;
+const oscFresh = osc.centres.filter(c => !c.existing_only), oscOld = osc.centres.filter(c => c.existing_only);
+const oscHtml = osc.centres.length ? `<h2 class="plate" id="overseas">Overseas study centres <b>${osc.centres.length} centres outside India</b></h2>
+<p class="prose">From IGNOU's <a href="${esc(osc.source)}">list of overseas study centres</a>${osc.updated_on ? ` (updated ${esc(osc.updated_on)})` : ''}. ${oscFresh.length} take new admissions${osc.programmes_pdf ? `; see the <a href="${esc(osc.programmes_pdf)}">programmes they offer</a>` : ''}${osc.fee_pdf ? ` and the <a href="${esc(osc.fee_pdf)}">fees</a>` : ''}. ${oscOld.length} former partner institutions serve existing students only. Zoom the map out to see them (hollow pins).</p>
+<ul class="rcs" id="olist">${oscFresh.map(oscLi).join('')}</ul>${oscOld.length ? `<h3 class="sub">For existing students only</h3><ul class="rcs">${oscOld.map(oscLi).join('')}</ul>` : ''}` : '';
+const oscGeo = osc.centres.filter(c => c.lat != null).map(c => [c.id, c.place, c.lat, c.lon, c.lines[0] || '', (c.lines.join(' ').match(EMAIL) || [''])[0]]);
 const rcGeo = rcData.centres.filter(r => r.geo).map(r => [r.name, +r.geo.lat.toFixed(4), +r.geo.lon.toFixed(4), r.state, r.address.join(', '), (r.email[0] || ''), r.site]);
-write('site/centres.html', page({ path: 'centres.html', root: '', tour: TOURS.centres, title: 'IGNOU regional centres map: address, phone, email | IGNOU Study Finder', desc: `Map and list of all ${rcData.centres.length} IGNOU regional centres with address, phone, email, website and the programmes each one offers.`,
+write('site/centres.html', page({ path: 'centres.html', root: '', tour: TOURS.centres, title: 'IGNOU regional centres map: address, phone, email | IGNOU Study Finder', desc: `Map and list of all ${rcData.centres.length} IGNOU regional centres and ${osc.centres.length} overseas study centres with address, phone, email, website and the programmes each one offers.`,
   head: '<link rel="stylesheet" href="vendor/leaflet/leaflet.css">',
   body: `<div class="sheet wrap"><h1 class="ask">Regional centres</h1>
 <p class="prose">Your regional centre handles admission, exams, assignments and study centres. Type a <b>programme</b> (code or name) to shortlist the regional and study centres where you can take it, from IGNOU's admission portal. Or type your <b>city or state</b> to find your centre.</p>
 <div class="filter"><label for="prog">Search</label><div class="combo"><input id="prog" class="find" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sugg" autocomplete="off" spellcheck="false" placeholder="Programme or place: MAWGSR, gender, BCA, Patna, Kerala…"><ul id="sugg" class="sugg" role="listbox" hidden></ul></div></div>
 <p id="count" class="mute" aria-live="polite"></p>
 <div id="map" role="region" aria-label="Map of regional centres"><noscript><p class="note" style="margin:1rem">The map needs JavaScript. All centres are listed below.</p></noscript></div>
-<p class="src">Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Points are placed at the PIN-code or locality centre (geocoded with OSM Nominatim and hand-checked), not the exact building. Details come from each centre's own website, retrieved ${esc(rcData.retrieved_at)}.</p>
-<h2 class="plate">All centres <b>address, phone, email, website</b></h2><ul class="rcs" id="list">${rcList}${extraList}</ul></div>
-<script>window.RC=${JSON.stringify(rcGeo).replace(/</g, '\\u003c')}</script><script src="vendor/leaflet/leaflet.js" defer></script><script src="centres.js" defer></script>` }));
+<p class="src">Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Points are placed at the PIN-code or locality centre (geocoded with OSM Nominatim and hand-checked), not the exact building. Details come from each centre's own website, retrieved ${esc(rcData.retrieved_at)}. India's outline and state lines: Survey of India, via <a href="https://github.com/yashveeeeeeer/india-geodata">india-geodata</a> (CC BY 4.0). Overseas centres are placed at their town or locality.</p>
+<h2 class="plate">All centres <b>address, phone, email, website</b></h2><ul class="rcs" id="list">${rcList}${extraList}</ul>${oscHtml}</div>
+<script>window.RC=${JSON.stringify(rcGeo).replace(/</g, '\\u003c')};window.OSC=${JSON.stringify(oscGeo).replace(/</g, '\\u003c')}</script><script src="vendor/leaflet/leaflet.js" defer></script><script src="centres.js" defer></script>` }));
 
 // ---------- calendar (from IGNOU's announcements; collect_calendar.mjs runs daily) ----------
 {
