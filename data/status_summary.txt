@@ -1,0 +1,1 @@
+Link check 2026-12-06: 67731 working of 71683 checked (94.5%), 146133 links in all. Changed since last check: 0 (0 recovered, 0 newly broken).
