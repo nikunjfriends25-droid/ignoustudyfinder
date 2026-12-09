@@ -1,6 +1,6 @@
 {
  "source": "https://ignouadmission.samarth.edu.in/index.php/site/programmes",
- "retrieved_at": "2026-12-07",
+ "retrieved_at": "2026-12-09",
  "programmes": [
   {
    "id": "676d7abb8ff9995458e2d12f0768c3a3372a64bb9e6588ce15ff5676d2afd4141217",
@@ -256407,7 +256407,7 @@
    "fee": "Credit weightage of each course",
    "centres": [
     {
-     "rc": "University Campus",
+     "rc": "IGNOU",
      "lsc_code": "RSD",
      "lsc": "REGIONAL SERVICE DIVISION"
     },
@@ -292462,17 +292462,17 @@
    "fee": "Rs.250/- per course Plus Registration Fee & Development Fee as applicable",
    "centres": [
     {
-     "rc": "University Campus",
+     "rc": "IGNOU",
      "lsc_code": "SOCIS",
      "lsc": "School of Computer and Information Sciences"
     },
     {
-     "rc": "University Campus",
+     "rc": "IGNOU",
      "lsc_code": "SOGDS",
      "lsc": "School of Gender and Development Studies"
     },
     {
-     "rc": "University Campus",
+     "rc": "IGNOU",
      "lsc_code": "SOMS",
      "lsc": "School of Management Studies"
     }
@@ -367877,7 +367877,7 @@
    "fee": "Rs. 8500/- per year plus Registration + Development fee as applicable",
    "centres": [
     {
-     "rc": "University Campus",
+     "rc": "IGNOU",
      "lsc_code": "SOPVA",
      "lsc": "School of Performing and Visual Arts"
     }
