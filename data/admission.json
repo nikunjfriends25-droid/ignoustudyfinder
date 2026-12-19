@@ -1,6 +1,6 @@
 {
  "source": "https://ignouadmission.samarth.edu.in/index.php/site/programmes",
- "retrieved_at": "2026-12-15",
+ "retrieved_at": "2026-12-19",
  "programmes": [
   {
    "id": "676d7abb8ff9995458e2d12f0768c3a3372a64bb9e6588ce15ff5676d2afd4141217",
@@ -51241,11 +51241,6 @@
      "rc": "JABALPUR",
      "lsc_code": "1502",
      "lsc": "RDVV UNIVERSITY JABALPUR (1502)"
-    },
-    {
-     "rc": "RAJKOT",
-     "lsc_code": "0960",
-     "lsc": "Smt S B Gardi Instt of Home Science 0960"
     },
     {
      "rc": "MADURAI",
@@ -159856,6 +159851,11 @@
      "lsc": "SATYAWATI COLLEGE (MORNING) (29057)"
     },
     {
+     "rc": "DELHI 2 Indraprastha Estate ITO",
+     "lsc_code": "0729",
+     "lsc": "SWAMI SHRADHANAND COLLEGE (729)"
+    },
+    {
      "rc": "ITANAGAR",
      "lsc_code": "0301",
      "lsc": "D N GOVERNMENT COLLEG ITANAGAR 0301"
@@ -160822,11 +160822,6 @@
      "rc": "JABALPUR",
      "lsc_code": "1502",
      "lsc": "RDVV UNIVERSITY JABALPUR (1502)"
-    },
-    {
-     "rc": "RAJKOT",
-     "lsc_code": "4200",
-     "lsc": "IGNOU REGIONAL CENTRE RAJKOT LSC Code 4200"
     },
     {
      "rc": "MADURAI",
@@ -169084,11 +169079,6 @@
      "lsc": "RDVV UNIVERSITY JABALPUR (1502)"
     },
     {
-     "rc": "RAJKOT",
-     "lsc_code": "0960",
-     "lsc": "Smt S B Gardi Instt of Home Science 0960"
-    },
-    {
      "rc": "MADURAI",
      "lsc_code": "2504",
      "lsc": "BISHOP HEBER COLLEGE (2504)"
@@ -169234,7 +169224,7 @@
    "mode": "Open Distance Learning",
    "duration": "4 Years",
    "medium": "ENGLISH",
-   "eligibility": "10+2 with Science/Agriculture subjects",
+   "eligibility": "10+2 with Science (Physics, Chemistry and Biology/Biochemistry)",
    "fee": "For first three years fee will be Rs. 6,000 /- per year Total = Rs. 18,000/-",
    "centres": [
     {
@@ -222233,11 +222223,6 @@
     },
     {
      "rc": "RAJKOT",
-     "lsc_code": "0960",
-     "lsc": "Smt S B Gardi Instt of Home Science 0960"
-    },
-    {
-     "rc": "RAJKOT",
      "lsc_code": "0923",
      "lsc": "TOLANI COMMERCE COLLEGE ADIPUR 0923"
     },
@@ -229025,6 +229010,11 @@
      "lsc": "RAMANUJAM COLLEGE OF EDUCATION (07180P)"
     },
     {
+     "rc": "DELHI 1 Jasola Institutional Area",
+     "lsc_code": "07190P",
+     "lsc": "Shri Lal Bahadur Shastri Rashtriya Sanskrit Vidyapeeth"
+    },
+    {
      "rc": "NAVY-NEW DELHI",
      "lsc_code": "7101",
      "lsc": "IGNOU-NAVY RECOG. STUDY CENTRE (7101)"
@@ -229621,11 +229611,6 @@
      "rc": "NOIDA",
      "lsc_code": "39033",
      "lsc": "CH. CHHOTU RAM PG COLLEGE (39033P)"
-    },
-    {
-     "rc": "RAJKOT",
-     "lsc_code": "4200",
-     "lsc": "IGNOU REGIONAL CENTRE RAJKOT LSC Code 4200"
     },
     {
      "rc": "MADURAI",
@@ -234456,11 +234441,6 @@
      "lsc": "IGNOU REGIONAL CENTRE JABALPUR LSC Code 4100"
     },
     {
-     "rc": "RAJKOT",
-     "lsc_code": "4200",
-     "lsc": "IGNOU REGIONAL CENTRE RAJKOT LSC Code 4200"
-    },
-    {
      "rc": "KORAPUT",
      "lsc_code": "4400",
      "lsc": "IGNOU REGIONAL CENTRE KORAPUT LSC Code 4400"
@@ -235112,6 +235092,11 @@
      "rc": "DELHI 2 Indraprastha Estate ITO",
      "lsc_code": "29057",
      "lsc": "SATYAWATI COLLEGE (MORNING) (29057)"
+    },
+    {
+     "rc": "DELHI 2 Indraprastha Estate ITO",
+     "lsc_code": "0729",
+     "lsc": "SWAMI SHRADHANAND COLLEGE (729)"
     },
     {
      "rc": "SRINAGAR",
@@ -240398,11 +240383,6 @@
      "rc": "RAJKOT",
      "lsc_code": "0914",
      "lsc": "IGNOU STUDY CENTRE JAMNAGAR (914)"
-    },
-    {
-     "rc": "RAJKOT",
-     "lsc_code": "0960",
-     "lsc": "Smt S B Gardi Instt of Home Science 0960"
     },
     {
      "rc": "MADURAI",
@@ -261568,11 +261548,6 @@
      "rc": "JABALPUR",
      "lsc_code": "4100",
      "lsc": "IGNOU REGIONAL CENTRE JABALPUR LSC Code 4100"
-    },
-    {
-     "rc": "RAJKOT",
-     "lsc_code": "4200",
-     "lsc": "IGNOU REGIONAL CENTRE RAJKOT LSC Code 4200"
     },
     {
      "rc": "MADURAI",
@@ -283258,11 +283233,6 @@
     },
     {
      "rc": "RAJKOT",
-     "lsc_code": "0960",
-     "lsc": "Smt S B Gardi Instt of Home Science 0960"
-    },
-    {
-     "rc": "RAJKOT",
      "lsc_code": "0923",
      "lsc": "TOLANI COMMERCE COLLEGE ADIPUR 0923"
     },
@@ -288212,11 +288182,6 @@
      "lsc": "IGNOU REGIONAL CENTRE JORHAT LSC Code 3700"
     },
     {
-     "rc": "RAJKOT",
-     "lsc_code": "4200",
-     "lsc": "IGNOU REGIONAL CENTRE RAJKOT LSC Code 4200"
-    },
-    {
      "rc": "MADURAI",
      "lsc_code": "43015",
      "lsc": "IGNOU REGIONAL CENTRE (43015)"
@@ -292739,6 +292704,11 @@
      "rc": "DELHI 1 Jasola Institutional Area",
      "lsc_code": "0700",
      "lsc": "IGNOU REGIONAL CENTRE DELHI1 LSC CODE 0700"
+    },
+    {
+     "rc": "DELHI 1 Jasola Institutional Area",
+     "lsc_code": "07190P",
+     "lsc": "Shri Lal Bahadur Shastri Rashtriya Sanskrit Vidyapeeth"
     },
     {
      "rc": "PANAJI",
@@ -301987,6 +301957,11 @@
      "rc": "DELHI 1 Jasola Institutional Area",
      "lsc_code": "07180",
      "lsc": "RAMANUJAM COLLEGE OF EDUCATION (07180P)"
+    },
+    {
+     "rc": "DELHI 1 Jasola Institutional Area",
+     "lsc_code": "07190P",
+     "lsc": "Shri Lal Bahadur Shastri Rashtriya Sanskrit Vidyapeeth"
     },
     {
      "rc": "PANAJI",
@@ -351682,16 +351657,6 @@
      "lsc": "SREE NARAYANA COLLEGE (1413)"
     },
     {
-     "rc": "RAJKOT",
-     "lsc_code": "42012",
-     "lsc": "DEPARTMENT OF ELECTRONICS SAURASHTRA UNIVERSITY 42012"
-    },
-    {
-     "rc": "RAJKOT",
-     "lsc_code": "42011",
-     "lsc": "IGNOU STUDY CENTRE RAJKOT (42011)"
-    },
-    {
      "rc": "MADURAI",
      "lsc_code": "2504",
      "lsc": "BISHOP HEBER COLLEGE (2504)"
@@ -353433,11 +353398,6 @@
      "rc": "JABALPUR",
      "lsc_code": "4100",
      "lsc": "IGNOU REGIONAL CENTRE JABALPUR LSC Code 4100"
-    },
-    {
-     "rc": "RAJKOT",
-     "lsc_code": "4200",
-     "lsc": "IGNOU REGIONAL CENTRE RAJKOT LSC Code 4200"
     },
     {
      "rc": "MADURAI",
@@ -355576,21 +355536,6 @@
      "rc": "JABALPUR",
      "lsc_code": "1502",
      "lsc": "RDVV UNIVERSITY JABALPUR (1502)"
-    },
-    {
-     "rc": "RAJKOT",
-     "lsc_code": "42012",
-     "lsc": "DEPARTMENT OF ELECTRONICS SAURASHTRA UNIVERSITY 42012"
-    },
-    {
-     "rc": "RAJKOT",
-     "lsc_code": "42011",
-     "lsc": "IGNOU STUDY CENTRE RAJKOT (42011)"
-    },
-    {
-     "rc": "RAJKOT",
-     "lsc_code": "0923",
-     "lsc": "TOLANI COMMERCE COLLEGE ADIPUR 0923"
     },
     {
      "rc": "MADURAI",
@@ -369402,11 +369347,6 @@
      "lsc": "IGNOU REGIONAL CENTRE JABALPUR LSC Code 4100"
     },
     {
-     "rc": "RAJKOT",
-     "lsc_code": "4200",
-     "lsc": "IGNOU REGIONAL CENTRE RAJKOT LSC Code 4200"
-    },
-    {
      "rc": "MADURAI",
      "lsc_code": "43087",
      "lsc": "Central University of Tamil Nadu"
@@ -371525,11 +371465,6 @@
      "lsc": "COLLEGE OF AGRICULTURE (1455)"
     },
     {
-     "rc": "RAJKOT",
-     "lsc_code": "0960",
-     "lsc": "Smt S B Gardi Instt of Home Science 0960"
-    },
-    {
      "rc": "MADURAI",
      "lsc_code": "2504",
      "lsc": "BISHOP HEBER COLLEGE (2504)"
@@ -371792,11 +371727,6 @@
      "rc": "JABALPUR",
      "lsc_code": "4100",
      "lsc": "IGNOU REGIONAL CENTRE JABALPUR LSC Code 4100"
-    },
-    {
-     "rc": "RAJKOT",
-     "lsc_code": "4200",
-     "lsc": "IGNOU REGIONAL CENTRE RAJKOT LSC Code 4200"
     },
     {
      "rc": "MADURAI",
@@ -372266,6 +372196,11 @@
      "rc": "KOLKATA",
      "lsc_code": "2802",
      "lsc": "ST. XAVIER'S COLLEGE (2802)"
+    },
+    {
+     "rc": "DELHI 2 Indraprastha Estate ITO",
+     "lsc_code": "2900",
+     "lsc": "IGNOU REGIONAL CENTRE DELHI2 LSC CODE 2900"
     },
     {
      "rc": "ITANAGAR",
@@ -376949,11 +376884,6 @@
      "lsc": "IGNOU REGIONAL CENTRE JABALPUR LSC Code 4100"
     },
     {
-     "rc": "RAJKOT",
-     "lsc_code": "4200",
-     "lsc": "IGNOU REGIONAL CENTRE RAJKOT LSC Code 4200"
-    },
-    {
      "rc": "MADURAI",
      "lsc_code": "43087",
      "lsc": "Central University of Tamil Nadu"
@@ -380686,6 +380616,11 @@
      "rc": "JAIPUR",
      "lsc_code": "23153",
      "lsc": "INT. SCHOOL OF INFORMATICS & MGT (ISIM), JAIPUR (23153)"
+    },
+    {
+     "rc": "DELHI 2 Indraprastha Estate ITO",
+     "lsc_code": "2900",
+     "lsc": "IGNOU REGIONAL CENTRE DELHI2 LSC CODE 2900"
     },
     {
      "rc": "SRINAGAR",
@@ -388942,11 +388877,6 @@
      "lsc": "RDVV UNIVERSITY JABALPUR (1502)"
     },
     {
-     "rc": "RAJKOT",
-     "lsc_code": "4200",
-     "lsc": "IGNOU REGIONAL CENTRE RAJKOT LSC Code 4200"
-    },
-    {
      "rc": "MADURAI",
      "lsc_code": "2504",
      "lsc": "BISHOP HEBER COLLEGE (2504)"
@@ -391308,6 +391238,11 @@
      "lsc": "IGNOU REGIONAL CENTRE DELHI1 LSC CODE 0700"
     },
     {
+     "rc": "DELHI 1 Jasola Institutional Area",
+     "lsc_code": "07190P",
+     "lsc": "Shri Lal Bahadur Shastri Rashtriya Sanskrit Vidyapeeth"
+    },
+    {
      "rc": "NAVY-NEW DELHI",
      "lsc_code": "7101",
      "lsc": "IGNOU-NAVY RECOG. STUDY CENTRE (7101)"
@@ -391580,11 +391515,6 @@
      "rc": "TRIVANDRUM",
      "lsc_code": "4000",
      "lsc": "IGNOU REGIONAL CENTRE TRIVANDRUM LSC Code 4000"
-    },
-    {
-     "rc": "RAJKOT",
-     "lsc_code": "4200",
-     "lsc": "IGNOU REGIONAL CENTRE RAJKOT LSC Code 4200"
     },
     {
      "rc": "MADURAI",
@@ -392357,11 +392287,6 @@
      "rc": "JABALPUR",
      "lsc_code": "4100",
      "lsc": "IGNOU REGIONAL CENTRE JABALPUR LSC Code 4100"
-    },
-    {
-     "rc": "RAJKOT",
-     "lsc_code": "4200",
-     "lsc": "IGNOU REGIONAL CENTRE RAJKOT LSC Code 4200"
     },
     {
      "rc": "MADURAI",
@@ -399219,11 +399144,6 @@
      "lsc": "IGNOU REGIONAL CENTRE JABALPUR LSC Code 4100"
     },
     {
-     "rc": "RAJKOT",
-     "lsc_code": "4200",
-     "lsc": "IGNOU REGIONAL CENTRE RAJKOT LSC Code 4200"
-    },
-    {
      "rc": "MADURAI",
      "lsc_code": "43015",
      "lsc": "IGNOU REGIONAL CENTRE (43015)"
@@ -400614,6 +400534,11 @@
      "rc": "AGARTALA",
      "lsc_code": "2601",
      "lsc": "TRIPURA UNIVERSITY (2601)"
+    },
+    {
+     "rc": "DELHI 2 Indraprastha Estate ITO",
+     "lsc_code": "2900",
+     "lsc": "IGNOU REGIONAL CENTRE DELHI2 LSC CODE 2900"
     },
     {
      "rc": "SRINAGAR",
@@ -403732,6 +403657,11 @@
      "rc": "CHANDIGARH",
      "lsc_code": "06041",
      "lsc": "Dev Samaj College of Education Chandigarh 06041"
+    },
+    {
+     "rc": "DELHI 1 Jasola Institutional Area",
+     "lsc_code": "07190P",
+     "lsc": "Shri Lal Bahadur Shastri Rashtriya Sanskrit Vidyapeeth"
     },
     {
      "rc": "NAVY-NEW DELHI",
