@@ -1,6 +1,6 @@
 {
  "source": "https://ignouadmission.samarth.edu.in/index.php/site/programmes",
- "retrieved_at": "2026-12-28",
+ "retrieved_at": "2026-12-31",
  "programmes": [
   {
    "id": "676d7abb8ff9995458e2d12f0768c3a3372a64bb9e6588ce15ff5676d2afd4141217",
@@ -37493,11 +37493,6 @@
      "rc": "HYDERABAD",
      "lsc_code": "01162",
      "lsc": "St. Ann’s College for Women (01162)"
-    },
-    {
-     "rc": "SHIMLA",
-     "lsc_code": "1134",
-     "lsc": "ST. BEDE'S COLLEGE NAV BAHAR"
     },
     {
      "rc": "JAMMU",
@@ -112772,11 +112767,6 @@
      "lsc": "St. Ann’s College for Women (01162)"
     },
     {
-     "rc": "SHIMLA",
-     "lsc_code": "1134",
-     "lsc": "ST. BEDE'S COLLEGE NAV BAHAR"
-    },
-    {
      "rc": "JAMMU",
      "lsc_code": "1201",
      "lsc": "UNIVERSITY OF JAMMU (1201)"
@@ -168122,11 +168112,6 @@
    "fee": "Rs.6700/- plus Registration/Development fee as applicable",
    "centres": [
     {
-     "rc": "HYDERABAD",
-     "lsc_code": "0146",
-     "lsc": "NIZAMS INST OF MED. SCIENCES (146)"
-    },
-    {
      "rc": "BHOPAL",
      "lsc_code": "15275",
      "lsc": "All India Institute of Medical Sciences_AIIMS_ Bhopal 15275"
@@ -169260,11 +169245,6 @@
      "rc": "JORHAT",
      "lsc_code": "3700",
      "lsc": "IGNOU REGIONAL CENTRE JORHAT LSC Code 3700"
-    },
-    {
-     "rc": "DELHI 3 Naraina",
-     "lsc_code": "0767",
-     "lsc": "ARMY HOSPITAL (R&R) (767)"
     },
     {
      "rc": "NOIDA",
@@ -236187,6 +236167,21 @@
      "rc": "IGNOU",
      "lsc_code": "IGNOU",
      "lsc": "IGNOU"
+    },
+    {
+     "rc": "IGNOU",
+     "lsc_code": "SOCIS",
+     "lsc": "School of Computer and Information Sciences"
+    },
+    {
+     "rc": "IGNOU",
+     "lsc_code": "SOGDS",
+     "lsc": "School of Gender and Development Studies"
+    },
+    {
+     "rc": "IGNOU",
+     "lsc_code": "SOMS",
+     "lsc": "School of Management Studies"
     }
    ],
    "source_url": "https://ignouadmission.samarth.edu.in/index.php/site/programme-detail?id=263d4d3f6744764f56abf2dd21fab16494107eecef07e5ee28c67c47722ff98e1909"
@@ -281774,7 +281769,7 @@
    "duration": "2 Years",
    "medium": "ENGLISH",
    "eligibility": "B.A. in Russian or Graduate in any discpline with Advance Diploma or Certificate in Russian",
-   "fee": "Rs.7000/- per year Plus Registration Fee & Development Fee as applicable",
+   "fee": "Rs.7000/- per year Plus Registration Fee & Development Fee as applicable (Only soft copy SLM is available for this programme)",
    "centres": [
     {
      "rc": "HYDERABAD",
@@ -296992,11 +296987,6 @@
     },
     {
      "rc": "DELHI 3 Naraina",
-     "lsc_code": "0767",
-     "lsc": "ARMY HOSPITAL (R&R) (767)"
-    },
-    {
-     "rc": "DELHI 3 Naraina",
      "lsc_code": "38039",
      "lsc": "IGNOU REGIONAL CENTRE DELHI3 LSC Code 38039"
     },
@@ -308815,6 +308805,950 @@
    "source_url": "https://ignouadmission.samarth.edu.in/index.php/site/programme-detail?id=e3ab1db26390490cd992bd7b80b3696c35d91cf758471ef66f8375333bce0a251110"
   },
   {
+   "id": "fa7f91998127ac308bd478270793e077cc8d912ced655321af3faa6be2b7c4171916",
+   "code": "MLISI",
+   "name": "Master of Library and Information Science Integrated",
+   "type": "DEGREE",
+   "mode": "Open Distance Learning",
+   "duration": "2 Years",
+   "medium": "ENGLISH HINDI",
+   "eligibility": "Eligibility for first-year admission: i) Bachelor's Degree in any stream.",
+   "fee": "First Year Fee :",
+   "centres": [
+    {
+     "rc": "HYDERABAD",
+     "lsc_code": "01131",
+     "lsc": "Aurora's Business School (01131)"
+    },
+    {
+     "rc": "KARNAL",
+     "lsc_code": "1014",
+     "lsc": "GOVT. P.G. NATIONAL COLLEGE (1014)"
+    },
+    {
+     "rc": "SHIMLA",
+     "lsc_code": "1101",
+     "lsc": "GOVERNMENT DEGREE COLLEGE (1101)"
+    },
+    {
+     "rc": "SHIMLA",
+     "lsc_code": "1105",
+     "lsc": "GOVERNMENT DEGREE COLLEGE (1105)"
+    },
+    {
+     "rc": "SHIMLA",
+     "lsc_code": "1107",
+     "lsc": "GOVERNMENT DEGREE COLLEGE, GDC. Kullu (1107)"
+    },
+    {
+     "rc": "SHIMLA",
+     "lsc_code": "1103",
+     "lsc": "Govt. Degree College, (1103)"
+    },
+    {
+     "rc": "JAMMU",
+     "lsc_code": "1212P",
+     "lsc": "DEPARTMENT OF LIB. SCIENCE (1212)"
+    },
+    {
+     "rc": "BANGALORE",
+     "lsc_code": "13181",
+     "lsc": "M S Ramaiah College of Arts Science and Commerce _Autonomous_"
+    },
+    {
+     "rc": "BANGALORE",
+     "lsc_code": "1320",
+     "lsc": "Nrupathunga University BANGALORE 1320"
+    },
+    {
+     "rc": "COCHIN",
+     "lsc_code": "1406",
+     "lsc": "CMS COLLEGE (1406)"
+    },
+    {
+     "rc": "BHOPAL",
+     "lsc_code": "1500",
+     "lsc": "IGNOU REGIONAL CENTRE BHOPAL LSC Code 1500"
+    },
+    {
+     "rc": "BHOPAL",
+     "lsc_code": "1504",
+     "lsc": "JIWAJI UNIVERSITY GWALIOR"
+    },
+    {
+     "rc": "BHOPAL",
+     "lsc_code": "1501",
+     "lsc": "MOTILAL VIGYAN MAHAVIDYALAYA (1501)"
+    },
+    {
+     "rc": "PUNE",
+     "lsc_code": "16144",
+     "lsc": "ABEDA INAMDAR SENIOR COLLEGE OF ARTS SCIENCE AND COMMERCE PUNE 16144"
+    },
+    {
+     "rc": "IMPHAL",
+     "lsc_code": "1701",
+     "lsc": "MANIPUR UNIVERSITY (1701)"
+    },
+    {
+     "rc": "SHILLONG",
+     "lsc_code": "1801",
+     "lsc": "NORTH EASTERN HILL UNIVERSITY (1801)"
+    },
+    {
+     "rc": "AIZWAL",
+     "lsc_code": "1901",
+     "lsc": "GOVERNMENT AIZAWL COLLEGE (1901)"
+    },
+    {
+     "rc": "AIZWAL",
+     "lsc_code": "1927",
+     "lsc": "GOVT J BUANA COLLEGE (1927)"
+    },
+    {
+     "rc": "PORT BLAIR",
+     "lsc_code": "0201",
+     "lsc": "JNR MAHAVIDYALALA (201)"
+    },
+    {
+     "rc": "PORT BLAIR",
+     "lsc_code": "0208",
+     "lsc": "M G GOVT COLLEGE (208)"
+    },
+    {
+     "rc": "KOHIMA",
+     "lsc_code": "2000",
+     "lsc": "IGNOU REGIONAL CENTRE KOHIMA LSC Code 2000"
+    },
+    {
+     "rc": "BHUBANESHWAR",
+     "lsc_code": "21185",
+     "lsc": "J.K.B.K. COLLEGE, CUTTACK (21185)"
+    },
+    {
+     "rc": "BHUBANESHWAR",
+     "lsc_code": "2104",
+     "lsc": "KHALIKOTE COLLEGE (2104)"
+    },
+    {
+     "rc": "BHUBANESHWAR",
+     "lsc_code": "2101",
+     "lsc": "KIIT, PATIA (2101)"
+    },
+    {
+     "rc": "KHANNA",
+     "lsc_code": "2299",
+     "lsc": "NIRMAN CAMPUS OF EDUCATION RESEARCH and TRAINING SUNAM LSC 2299"
+    },
+    {
+     "rc": "JAIPUR",
+     "lsc_code": "23135",
+     "lsc": "GOVT. ARTS PG COLLEGE, KOTA (23135)"
+    },
+    {
+     "rc": "JAIPUR",
+     "lsc_code": "23153",
+     "lsc": "INT. SCHOOL OF INFORMATICS & MGT (ISIM), JAIPUR (23153)"
+    },
+    {
+     "rc": "JAIPUR",
+     "lsc_code": "23192",
+     "lsc": "Seth Gyaniram Bansidhar Podar College Nawalgarh"
+    },
+    {
+     "rc": "JAIPUR",
+     "lsc_code": "23140",
+     "lsc": "SH. BHAWANI NIKETAN PG BOYS COLLEGE, JAIPUR (23140)"
+    },
+    {
+     "rc": "JAIPUR",
+     "lsc_code": "23194",
+     "lsc": "Sophia Girls College Ajmer 23194"
+    },
+    {
+     "rc": "GANGTOK",
+     "lsc_code": "2401",
+     "lsc": "SIKKIM GOVERNMENT COLLEGE (2401)"
+    },
+    {
+     "rc": "CHENNAI",
+     "lsc_code": "2501",
+     "lsc": "DDGD VAISHNAVA COLLEGE (2501)"
+    },
+    {
+     "rc": "CHENNAI",
+     "lsc_code": "2534",
+     "lsc": "ER. PERUMAL MANIMEKALAI P'NIC (2534)"
+    },
+    {
+     "rc": "CHENNAI",
+     "lsc_code": "2578",
+     "lsc": "GURU NANAK COLLEGE (2578)"
+    },
+    {
+     "rc": "CHENNAI",
+     "lsc_code": "2532",
+     "lsc": "JAYA COLLEGE OF ARTS & SCIENCE (2532)"
+    },
+    {
+     "rc": "CHENNAI",
+     "lsc_code": "25230",
+     "lsc": "Vivekanandha College of Arts and Sciences for Women LSC Code 25230"
+    },
+    {
+     "rc": "AGARTALA",
+     "lsc_code": "2601",
+     "lsc": "TRIPURA UNIVERSITY (2601)"
+    },
+    {
+     "rc": "LUCKNOW",
+     "lsc_code": "27197",
+     "lsc": "BRAHMANAND COLLEGE KANPUR (27197)"
+    },
+    {
+     "rc": "LUCKNOW",
+     "lsc_code": "2701",
+     "lsc": "JAI NARAIN DEGREE COLLEGE LUCKNOW (2701)"
+    },
+    {
+     "rc": "LUCKNOW",
+     "lsc_code": "2767",
+     "lsc": "PT. JAWAHAR LAL NEHRU (PG) COLLEGE BANDA (2767)"
+    },
+    {
+     "rc": "KOLKATA",
+     "lsc_code": "2809",
+     "lsc": "BANWARILAL BHALOTIA COLLEGE (2809)"
+    },
+    {
+     "rc": "KOLKATA",
+     "lsc_code": "2842",
+     "lsc": "BHAIRAB GANGULY COLLEGE (2842)"
+    },
+    {
+     "rc": "KOLKATA",
+     "lsc_code": "2848",
+     "lsc": "DURGAPUR WOMEN'S COLLEGE (2848)"
+    },
+    {
+     "rc": "KOLKATA",
+     "lsc_code": "2807",
+     "lsc": "JAGANNATH KISHORE COLLEGE (2807)"
+    },
+    {
+     "rc": "KOLKATA",
+     "lsc_code": "2813",
+     "lsc": "MIDNAPUR COLLEGE (2813)"
+    },
+    {
+     "rc": "KOLKATA",
+     "lsc_code": "28162",
+     "lsc": "Vidyasagar College for Women IGNOU LSC 28162"
+    },
+    {
+     "rc": "DELHI 2 Indraprastha Estate ITO",
+     "lsc_code": "29057",
+     "lsc": "SATYAWATI COLLEGE (MORNING) (29057)"
+    },
+    {
+     "rc": "DELHI 2 Indraprastha Estate ITO",
+     "lsc_code": "0729",
+     "lsc": "SWAMI SHRADHANAND COLLEGE (729)"
+    },
+    {
+     "rc": "ITANAGAR",
+     "lsc_code": "0301",
+     "lsc": "D N GOVERNMENT COLLEG ITANAGAR 0301"
+    },
+    {
+     "rc": "ITANAGAR",
+     "lsc_code": "0305",
+     "lsc": "INDIRA GANDHI GOVT. COLLEGE (305)"
+    },
+    {
+     "rc": "SRINAGAR",
+     "lsc_code": "1231",
+     "lsc": "DEPTT. OF LIBRARY & INFORMATION SCIENCE (1231P)"
+    },
+    {
+     "rc": "DEHRADUN",
+     "lsc_code": "2705",
+     "lsc": "D.A.V. PG COLLEGE DEHRADUN (2705)"
+    },
+    {
+     "rc": "DEHRADUN",
+     "lsc_code": "2762",
+     "lsc": "D.S.B CAMPUS KUMAON UNIV., NAINITAL (2762)"
+    },
+    {
+     "rc": "DEHRADUN",
+     "lsc_code": "3715",
+     "lsc": "G B PANT UNIVERSITY (3715)"
+    },
+    {
+     "rc": "DEHRADUN",
+     "lsc_code": "2752",
+     "lsc": "HNB GARHWAL UNIVERSITY, SRINAGAR (2752)"
+    },
+    {
+     "rc": "RANCHI",
+     "lsc_code": "0502",
+     "lsc": "JAMSHEDPUR COOPERATIVE COLLEGE (502)"
+    },
+    {
+     "rc": "RANCHI",
+     "lsc_code": "3635",
+     "lsc": "MARWARI COLLEGE, RANCHI (3635)"
+    },
+    {
+     "rc": "RAIPUR",
+     "lsc_code": "1510",
+     "lsc": "PT. RAVI SHANKAR SHUKLA UNIV. (1510)"
+    },
+    {
+     "rc": "NAGPUR",
+     "lsc_code": "36029",
+     "lsc": "DR PANJABRAO DESHMUKH INSTITUTE OF MANAGEMENT TECHNOLOGY AND RESEARCH PDIMTR NAGPUR MAHARASHTRA"
+    },
+    {
+     "rc": "NAGPUR",
+     "lsc_code": "1607",
+     "lsc": "GURU NANAK BHAWAN NAGPUR MAHARASHTRA"
+    },
+    {
+     "rc": "JORHAT",
+     "lsc_code": "0410",
+     "lsc": "C.K.B. COMMERCE COLLEGE (410)"
+    },
+    {
+     "rc": "JORHAT",
+     "lsc_code": "0402",
+     "lsc": "D.K.D. COLLEGE (402)"
+    },
+    {
+     "rc": "JORHAT",
+     "lsc_code": "0407",
+     "lsc": "DIBRUGARH UNIVERSITY (407)"
+    },
+    {
+     "rc": "JORHAT",
+     "lsc_code": "0413",
+     "lsc": "LAKHIMPUR COMMERCE COLLEGE (413)"
+    },
+    {
+     "rc": "DELHI 3 Naraina",
+     "lsc_code": "0709",
+     "lsc": "ARYA BHATT COLLEGE (709)"
+    },
+    {
+     "rc": "DELHI 3 Naraina",
+     "lsc_code": "0775",
+     "lsc": "DELHI LIBRARY ASSOCIATION (0775P)"
+    },
+    {
+     "rc": "NOIDA",
+     "lsc_code": "2714",
+     "lsc": "HINDU COLLEGE (2714)"
+    },
+    {
+     "rc": "NOIDA",
+     "lsc_code": "2738",
+     "lsc": "I.P. (PG)COLLEGE BULANDSHAHR (2738)"
+    },
+    {
+     "rc": "NOIDA",
+     "lsc_code": "2743",
+     "lsc": "LAJPAT RAI (P.G.) COLLEGE SAHIBABAD (2743)"
+    },
+    {
+     "rc": "NOIDA",
+     "lsc_code": "2728",
+     "lsc": "MEERUT COLLEGE MEERUT (2728)"
+    },
+    {
+     "rc": "NOIDA",
+     "lsc_code": "27140",
+     "lsc": "R.B.D. COLLEGE BIJNORE (27140)"
+    },
+    {
+     "rc": "NOIDA",
+     "lsc_code": "2749",
+     "lsc": "S.D. COLLEGE, MUZAFFARNAGAR (2749)"
+    },
+    {
+     "rc": "NOIDA",
+     "lsc_code": "0771",
+     "lsc": "SHAHEED RAJ GURU COLLEGE OF APPLIED SCIENCES FOR W (0771P)"
+    },
+    {
+     "rc": "GUWAHATI",
+     "lsc_code": "0469",
+     "lsc": "GUWAHATI UNIVERSITY (469)"
+    },
+    {
+     "rc": "GUWAHATI",
+     "lsc_code": "0401",
+     "lsc": "Guwahati University Guwahati 0401"
+    },
+    {
+     "rc": "TRIVANDRUM",
+     "lsc_code": "40043",
+     "lsc": "Mar Ivanios College Trivandrum"
+    },
+    {
+     "rc": "TRIVANDRUM",
+     "lsc_code": "2511",
+     "lsc": "S.T. HINDU COLLEGE (2511)"
+    },
+    {
+     "rc": "TRIVANDRUM",
+     "lsc_code": "1413",
+     "lsc": "SREE NARAYANA COLLEGE (1413)"
+    },
+    {
+     "rc": "JABALPUR",
+     "lsc_code": "1566D",
+     "lsc": "GOVT. C.V. COLLEGE, DINDORI (1566D)"
+    },
+    {
+     "rc": "JABALPUR",
+     "lsc_code": "1566",
+     "lsc": "GOVT. C.V. COLLEGE, DINDORI (1566D)"
+    },
+    {
+     "rc": "JABALPUR",
+     "lsc_code": "1567",
+     "lsc": "GOVT. J.S.T. PG COLLEGE, BALAGHAT (1567D)"
+    },
+    {
+     "rc": "JABALPUR",
+     "lsc_code": "1502",
+     "lsc": "RDVV UNIVERSITY JABALPUR (1502)"
+    },
+    {
+     "rc": "MADURAI",
+     "lsc_code": "43087",
+     "lsc": "Central University of Tamil Nadu"
+    },
+    {
+     "rc": "SILIGURI",
+     "lsc_code": "2812",
+     "lsc": "A.B.N. SEAL GOVERNMENT COLLEGE (2812)"
+    },
+    {
+     "rc": "DARBHANGA",
+     "lsc_code": "46039",
+     "lsc": "Baba Vishwanath Kedarnath Vimala College Samastipur"
+    },
+    {
+     "rc": "DARBHANGA",
+     "lsc_code": "0504",
+     "lsc": "BRA BIHAR UNIVERSITY (504)"
+    },
+    {
+     "rc": "DARBHANGA",
+     "lsc_code": "0522",
+     "lsc": "C.M. COLLEGE (522)"
+    },
+    {
+     "rc": "DARBHANGA",
+     "lsc_code": "0551",
+     "lsc": "SAMASTIPUR COLLEGE (551)"
+    },
+    {
+     "rc": "ALIGARH",
+     "lsc_code": "2713",
+     "lsc": "ALIGARH MUSLIM UNIVERSITY, ALIGARH (2713)"
+    },
+    {
+     "rc": "ALIGARH",
+     "lsc_code": "47015",
+     "lsc": "SHRI VARSHNEY PG COLLEGE, ALIGARH (47015)"
+    },
+    {
+     "rc": "VARANASI",
+     "lsc_code": "2703",
+     "lsc": "ALLAHABAD DEGREE COLLEGE, ALLAHABAD (2703)"
+    },
+    {
+     "rc": "VARANASI",
+     "lsc_code": "2710",
+     "lsc": "KNIPSS SULTANPUR (2710)"
+    },
+    {
+     "rc": "VARANASI",
+     "lsc_code": "2708",
+     "lsc": "UDAI PRATAP AUTONOMOUS COLLEGE, VARANASI (2708)"
+    },
+    {
+     "rc": "MUMBAI",
+     "lsc_code": "49050",
+     "lsc": "SEVA SADAN COLLEGE OF EDUCATION (49050)"
+    },
+    {
+     "rc": "PATNA",
+     "lsc_code": "0529",
+     "lsc": "ANUGRAH NARAYAN COLLEGE (529)"
+    },
+    {
+     "rc": "RAGHUNATHGANJ",
+     "lsc_code": "2820",
+     "lsc": "RDK COLLEGE OF COMMERCE (2820D)"
+    },
+    {
+     "rc": "ARMY-KOLKATA",
+     "lsc_code": "5103",
+     "lsc": "5103"
+    },
+    {
+     "rc": "ARMY-KOLKATA",
+     "lsc_code": "5104",
+     "lsc": "5104"
+    },
+    {
+     "rc": "ARMY-KOLKATA",
+     "lsc_code": "5114",
+     "lsc": "HQ 111 SUB AREA (5114)"
+    },
+    {
+     "rc": "ARMY-KOLKATA",
+     "lsc_code": "5108",
+     "lsc": "HQ 17 MTN DIV (5108)"
+    },
+    {
+     "rc": "ARMY-KOLKATA",
+     "lsc_code": "5110",
+     "lsc": "HQ 27 MTN DIV (5110)"
+    },
+    {
+     "rc": "ARMY-KOLKATA",
+     "lsc_code": "5102",
+     "lsc": "HQ 3 CORPS (5102)"
+    },
+    {
+     "rc": "ARMY-KOLKATA",
+     "lsc_code": "5112",
+     "lsc": "HQ 57 MTN DIVISION (5112)"
+    },
+    {
+     "rc": "ARMY-KOLKATA",
+     "lsc_code": "5101",
+     "lsc": "IAEP HQ 101 AREA (5101)"
+    },
+    {
+     "rc": "ARMY-KOLKATA",
+     "lsc_code": "5106",
+     "lsc": "IAEP HQ 17 CORPS (5106)"
+    },
+    {
+     "rc": "ARMY-KOLKATA",
+     "lsc_code": "5111",
+     "lsc": "IAEP STUDY CENTRE (5111)"
+    },
+    {
+     "rc": "ARMY-KOLKATA",
+     "lsc_code": "5105",
+     "lsc": "IAEP STUDY CENTRE HQ BENGAL AREA (SC-5105)"
+    },
+    {
+     "rc": "ARMY-KOLKATA",
+     "lsc_code": "5107",
+     "lsc": "IAEP STUDY CENTRE-5107 (5107)"
+    },
+    {
+     "rc": "ARMY-KOLKATA",
+     "lsc_code": "5109",
+     "lsc": "IAEP, HQ 20 MTN DIVISION (5109)"
+    },
+    {
+     "rc": "ARMY-CHANDIMANDIR",
+     "lsc_code": "5201",
+     "lsc": "WESTERN COMMAND HRDC (5201)"
+    },
+    {
+     "rc": "ARMY-LUCKNOW",
+     "lsc_code": "5301",
+     "lsc": "5301"
+    },
+    {
+     "rc": "ARMY-LUCKNOW",
+     "lsc_code": "5302",
+     "lsc": "5302"
+    },
+    {
+     "rc": "ARMY-LUCKNOW",
+     "lsc_code": "5305",
+     "lsc": "5305"
+    },
+    {
+     "rc": "ARMY-LUCKNOW",
+     "lsc_code": "5307",
+     "lsc": "5307"
+    },
+    {
+     "rc": "ARMY-PUNE",
+     "lsc_code": "5402",
+     "lsc": "HQ 12 CORPS HRDC"
+    },
+    {
+     "rc": "ARMY-PUNE",
+     "lsc_code": "5403",
+     "lsc": "HQ 21 CORPS HRDC"
+    },
+    {
+     "rc": "ARMY-PUNE",
+     "lsc_code": "5405",
+     "lsc": "IAEP ARMY STUDY CENTRE 5405 (5405)"
+    },
+    {
+     "rc": "ARMY-PUNE",
+     "lsc_code": "5404",
+     "lsc": "SC HRDC IC/O BEG & CENTRE,PUNE"
+    },
+    {
+     "rc": "ARMY-PUNE",
+     "lsc_code": "5401",
+     "lsc": "SC HRDC II,C/O MEG & CENTRE,BANGALORE"
+    },
+    {
+     "rc": "ARMY-UDHAMPUR",
+     "lsc_code": "5505",
+     "lsc": "HQ 14 CORPS (HRDC) (5505)"
+    },
+    {
+     "rc": "ARMY-UDHAMPUR",
+     "lsc_code": "5503",
+     "lsc": "HQ 15 CORPS HRDC (5503)"
+    },
+    {
+     "rc": "ARMY-UDHAMPUR",
+     "lsc_code": "5504",
+     "lsc": "HQ 16 CORPS HRDC (5504)"
+    },
+    {
+     "rc": "ARMY-UDHAMPUR",
+     "lsc_code": "5510",
+     "lsc": "HQ 19 INF DIV (5510)"
+    },
+    {
+     "rc": "ARMY-UDHAMPUR",
+     "lsc_code": "5506",
+     "lsc": "HQ 25 INF DIV (5506)"
+    },
+    {
+     "rc": "ARMY-UDHAMPUR",
+     "lsc_code": "5511",
+     "lsc": "HQ 39 MTN DIV (5511)"
+    },
+    {
+     "rc": "ARMY-UDHAMPUR",
+     "lsc_code": "5507",
+     "lsc": "HRDC 3 INFANTRY DIV (5507)"
+    },
+    {
+     "rc": "ARMY-UDHAMPUR",
+     "lsc_code": "5501",
+     "lsc": "HRDC HQ NORTHERN COMMAND (5501)"
+    },
+    {
+     "rc": "ARMY-JAIPUR",
+     "lsc_code": "5203",
+     "lsc": "5203"
+    },
+    {
+     "rc": "ARMY-JAIPUR",
+     "lsc_code": "5601",
+     "lsc": "5601"
+    },
+    {
+     "rc": "ARMY-JAIPUR",
+     "lsc_code": "5605",
+     "lsc": "IAEP Learner Support Centre Sriganganagar 5605"
+    },
+    {
+     "rc": "ARMY-JAIPUR",
+     "lsc_code": "5303",
+     "lsc": "IGNOU ARMY RECOG. STUDY CENTER (5303)"
+    },
+    {
+     "rc": "CHANDIGARH",
+     "lsc_code": "0601",
+     "lsc": "DEPARTMENT OF CSE UIET SOUTH CAMPUS PUNJAB UNIVERSITY 0601"
+    },
+    {
+     "rc": "DELHI 1 Jasola Institutional Area",
+     "lsc_code": "0707",
+     "lsc": "JAMIA MILLIA ISLAMIA UNIVERSITY (707)"
+    },
+    {
+     "rc": "NAVY-NEW DELHI",
+     "lsc_code": "7101",
+     "lsc": "IGNOU-NAVY RECOG. STUDY CENTRE (7101)"
+    },
+    {
+     "rc": "NAVY-MUMBAI",
+     "lsc_code": "7201",
+     "lsc": "7201"
+    },
+    {
+     "rc": "NAVY-VISAKHAPATNAM",
+     "lsc_code": "7301",
+     "lsc": "IGNOU NAVY VIZAG (7301)"
+    },
+    {
+     "rc": "PANAJI",
+     "lsc_code": "0801",
+     "lsc": "SH. DAMODAR COLL. OF COM & ECO. (MARGAO GOA) (801)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8102",
+     "lsc": "IAR SPL. STUDY CENTRE (8102)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8109",
+     "lsc": "IAR SPL. STUDY CENTRE (8109)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8113",
+     "lsc": "IAR SPL. STUDY CENTRE (8113)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8116",
+     "lsc": "IAR SPL. STUDY CENTRE (8116)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8119",
+     "lsc": "IAR SPL. STUDY CENTRE (8119)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8122",
+     "lsc": "IAR SPL. STUDY CENTRE (8122)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8125",
+     "lsc": "IAR SPL. STUDY CENTRE (8125)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8127",
+     "lsc": "IAR SPL. STUDY CENTRE (8127)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8123",
+     "lsc": "IAR STUDY CENTRE"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8101",
+     "lsc": "IAR STUDY CENTRE (8101)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8103",
+     "lsc": "IAR STUDY CENTRE (8103)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8104",
+     "lsc": "IAR STUDY CENTRE (8104)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8105",
+     "lsc": "IAR STUDY CENTRE (8105)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8106",
+     "lsc": "IAR STUDY CENTRE (8106)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8107",
+     "lsc": "IAR STUDY CENTRE (8107)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8108",
+     "lsc": "IAR STUDY CENTRE (8108)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8110",
+     "lsc": "IAR STUDY CENTRE (8110)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8111",
+     "lsc": "IAR STUDY CENTRE (8111)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8112",
+     "lsc": "IAR STUDY CENTRE (8112)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8114",
+     "lsc": "IAR STUDY CENTRE (8114)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8115",
+     "lsc": "IAR STUDY CENTRE (8115)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8117",
+     "lsc": "IAR STUDY CENTRE (8117)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8118",
+     "lsc": "IAR STUDY CENTRE (8118)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8120",
+     "lsc": "IAR STUDY CENTRE (8120)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8121",
+     "lsc": "IAR STUDY CENTRE (8121)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8124",
+     "lsc": "IAR STUDY CENTRE (8124)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8126",
+     "lsc": "IAR STUDY CENTRE (8126)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8128",
+     "lsc": "IAR STUDY CENTRE (8128)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8129",
+     "lsc": "IAR STUDY CENTRE (8129)"
+    },
+    {
+     "rc": "IGNOU ASSAM RIFLES",
+     "lsc_code": "8130",
+     "lsc": "IAR STUDY CENTRE (8130)"
+    },
+    {
+     "rc": "VATAKARA",
+     "lsc_code": "1403",
+     "lsc": "JDT ISLAM (1403)"
+    },
+    {
+     "rc": "VATAKARA",
+     "lsc_code": "1485",
+     "lsc": "NIRMALAGIRI COLLEGE KOOTHUPARAMBA (IRISH) (1485)"
+    },
+    {
+     "rc": "VATAKARA",
+     "lsc_code": "1409",
+     "lsc": "PSMO COLLEGE (1409)"
+    },
+    {
+     "rc": "VATAKARA",
+     "lsc_code": "1430",
+     "lsc": "ST. MARRY'S COLLEGE (1430)"
+    },
+    {
+     "rc": "VISHAKHAPATNAM",
+     "lsc_code": "84002",
+     "lsc": "GOVERNMENT COLLEGE (AUTONOMOUS) (84002)"
+    },
+    {
+     "rc": "VISHAKHAPATNAM",
+     "lsc_code": "0110",
+     "lsc": "IDEAL COLLEGE OF ARTS AND SCIENCE (0110)"
+    },
+    {
+     "rc": "BIJAPUR",
+     "lsc_code": "1304",
+     "lsc": "GULBARGA UNIVERSITY CAMPUS GULBARGA (1304)"
+    },
+    {
+     "rc": "BIJAPUR",
+     "lsc_code": "1303",
+     "lsc": "J.S.S. COLLEGE VIDYAGIRI DHARWAD (1303)"
+    },
+    {
+     "rc": "DEOGHAR",
+     "lsc_code": "8700",
+     "lsc": "IGNOU REGIONAL CENTRE DEOGHAR LSC Code 8700"
+    },
+    {
+     "rc": "JODHPUR",
+     "lsc_code": "88012",
+     "lsc": "ARAVALI MAHAVIDHYALAY (88012)"
+    },
+    {
+     "rc": "JODHPUR",
+     "lsc_code": "2305",
+     "lsc": "BJS RAMPURIA JAIN COLLEGE (2305)"
+    },
+    {
+     "rc": "JODHPUR",
+     "lsc_code": "88053",
+     "lsc": "G D Memorial College"
+    },
+    {
+     "rc": "JODHPUR",
+     "lsc_code": "88008",
+     "lsc": "MAHILA P.G. MAHAVIDYALAYA (88008)"
+    },
+    {
+     "rc": "JODHPUR",
+     "lsc_code": "2302",
+     "lsc": "VIDYA BHAWAN RURAL INSTITUTE (2302)"
+    },
+    {
+     "rc": "AHMEDABAD",
+     "lsc_code": "0901",
+     "lsc": "L.D. ARTS COLLEGE (901)"
+    },
+    {
+     "rc": "AHMEDABAD",
+     "lsc_code": "0902",
+     "lsc": "M.S. UNIVERSITY (902)"
+    },
+    {
+     "rc": "ANGUL",
+     "lsc_code": "2108",
+     "lsc": "G M UNIVERSITY SAMBALPUR"
+    },
+    {
+     "rc": "ANGUL",
+     "lsc_code": "2103",
+     "lsc": "GOVT COLLEGE ROURKELA"
+    },
+    {
+     "rc": "ANGUL",
+     "lsc_code": "8900",
+     "lsc": "IGNOU Regional Centre Angul"
+    }
+   ],
+   "source_url": "https://ignouadmission.samarth.edu.in/index.php/site/programme-detail?id=fa7f91998127ac308bd478270793e077cc8d912ced655321af3faa6be2b7c4171916"
+  },
+  {
    "id": "9a8ef44b7096dcae2d61d08f5b7b30836ab49bf08ea3bcf59d8471cf618d26021114",
    "code": "MPA",
    "name": "MASTER OF ARTS (PUBLIC ADMINISTRATION)",
@@ -314432,11 +315366,6 @@
      "rc": "HYDERABAD",
      "lsc_code": "01162",
      "lsc": "St. Ann’s College for Women (01162)"
-    },
-    {
-     "rc": "SHIMLA",
-     "lsc_code": "1134",
-     "lsc": "ST. BEDE'S COLLEGE NAV BAHAR"
     },
     {
      "rc": "JAMMU",
@@ -329871,11 +330800,6 @@
      "rc": "SHIMLA",
      "lsc_code": "1124",
      "lsc": "GOVT. P.G. COLLEGE GDC. Sarkagha (1124)"
-    },
-    {
-     "rc": "SHIMLA",
-     "lsc_code": "1134",
-     "lsc": "ST. BEDE'S COLLEGE NAV BAHAR"
     },
     {
      "rc": "JAMMU",
